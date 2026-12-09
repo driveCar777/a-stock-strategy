@@ -1,0 +1,198 @@
+{
+  "run_id": "20261209_171309",
+  "date": "2026-12-09 17:13:09",
+  "token_status": {
+    "token_prefix": "tk_live_***c77_",
+    "status": "active",
+    "product_code": "basic_15000",
+    "duration_code": "30d",
+    "activated_at": "2026-12-06 14:40:36",
+    "expires_at": "2027-01-05 14:40:36",
+    "remaining_seconds": 2323646,
+    "remaining_text": "26天21小时27分钟",
+    "timezone": "Asia/Shanghai"
+  },
+  "stocks": [
+    {
+      "ts_code": "601398.SH",
+      "name": "工商银行",
+      "freq": "1min",
+      "rows": 1446,
+      "pages": 1,
+      "raw_items": 1446,
+      "inserted": 1446,
+      "dates": [
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-07",
+        "2026-12-08"
+      ]
+    },
+    {
+      "ts_code": "000001.SZ",
+      "name": "平安银行",
+      "freq": "1min",
+      "rows": 1446,
+      "pages": 1,
+      "raw_items": 1446,
+      "inserted": 1446,
+      "dates": [
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-07",
+        "2026-12-08"
+      ]
+    },
+    {
+      "ts_code": "300750.SZ",
+      "name": "宁德时代",
+      "freq": "1min",
+      "rows": 1446,
+      "pages": 1,
+      "raw_items": 1446,
+      "inserted": 1446,
+      "dates": [
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-07",
+        "2026-12-08"
+      ]
+    }
+  ],
+  "freqs": {
+    "5min": {
+      "rows": 294,
+      "pages": 1,
+      "raw_items": 294
+    },
+    "15min": {
+      "rows": 102,
+      "pages": 1,
+      "raw_items": 102
+    },
+    "30min": {
+      "rows": 54,
+      "pages": 1,
+      "raw_items": 54
+    },
+    "60min": {
+      "rows": 30,
+      "pages": 1,
+      "raw_items": 30
+    }
+  },
+  "realtime": {
+    "rt_k": {
+      "rows": 3,
+      "inserted": 3,
+      "data": [
+        {
+          "ts_code": "000001.SZ",
+          "name": "平安银行",
+          "pre_close": 12.19,
+          "open": 12.16,
+          "high": 12.2,
+          "low": 11.93,
+          "close": 12.08,
+          "vol": 131408651.0,
+          "amount": 1585762109.0
+        },
+        {
+          "ts_code": "300750.SZ",
+          "name": "宁德时代",
+          "pre_close": 201.25,
+          "open": 199.0,
+          "high": 202.35,
+          "low": 197.66,
+          "close": 199.58,
+          "vol": 39531103.0,
+          "amount": 7914469391.0
+        },
+        {
+          "ts_code": "601398.SH",
+          "name": "工商银行",
+          "pre_close": 8.9,
+          "open": 8.87,
+          "high": 8.9,
+          "low": 8.71,
+          "close": 8.81,
+          "vol": 362704560.0,
+          "amount": 3197561039.0
+        }
+      ]
+    },
+    "rt_min": {
+      "rows": 0,
+      "note": "收盘后无数据属预期"
+    }
+  },
+  "auction": {
+    "stk_auction": {
+      "rows": 6103,
+      "inserted": 6103
+    },
+    "stk_auction_o": {
+      "rows": 5583,
+      "inserted": 5583
+    },
+    "stk_auction_c": {
+      "rows": 5583,
+      "inserted": 5583
+    },
+    "today_o": {
+      "rows": 0,
+      "note": "本地竞价文件不可读取或查询失败"
+    }
+  },
+  "db": {
+    "stock_basic": 3,
+    "minute_bars": 4818,
+    "daily_bars": 18,
+    "auction_data": 17269,
+    "realtime_snapshots": 3,
+    "data_sync_log": 16,
+    "data_issues": 0
+  },
+  "issues": [],
+  "errors": [],
+  "daily": [
+    {
+      "ts_code": "601398.SH",
+      "days": 6,
+      "upserted": 6
+    },
+    {
+      "ts_code": "000001.SZ",
+      "days": 6,
+      "upserted": 6
+    },
+    {
+      "ts_code": "300750.SZ",
+      "days": 6,
+      "upserted": 6
+    }
+  ],
+  "consistency": [
+    {
+      "ts_code": "601398.SH",
+      "dates": 6,
+      "all_ok": true
+    },
+    {
+      "ts_code": "000001.SZ",
+      "dates": 6,
+      "all_ok": true
+    },
+    {
+      "ts_code": "300750.SZ",
+      "dates": 6,
+      "all_ok": true
+    }
+  ]
+}

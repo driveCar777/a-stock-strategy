@@ -1,0 +1,75 @@
+# ========== 数据与数据库（不提交，可由脚本重新生成）==========
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+stock_strategy/data/
+data/
+*.parquet
+*.csv
+
+# ========== 大文件与二进制 ==========
+_moect/
+.pylibs/
+build/
+snapshot/
+.tmp/
+*.exe
+*.dll
+*.pyd
+*.zip
+*.7z
+
+# ========== Python ==========
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# ========== 日志与临时 ==========
+*.log
+*.out
+*.tmp
+*.bak
+~$*
+.cache/
+
+# ========== 敏感信息（绝不能提交）==========
+*卡号*
+token*.txt
+*token*.json
+*.env
+.env.*
+secrets*
+credentials*
+
+# ========== 编辑器/系统 ==========
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ========== 报告不排除（需要入库）==========
+!stock_strategy/reports/**
+!data_audit/results/**
+
+# ========== 根目录历史探索脚本（已失效，不纳入仓库）==========
+# 只保留仓库级 README 与 .gitignore
+/*.py
+/*.md
+!/README.md
+/*.json
+/*.txt
+/*.log
+/*.csv
+/*.png
+/*.lnk
+

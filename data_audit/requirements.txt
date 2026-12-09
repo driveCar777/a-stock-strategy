@@ -1,0 +1,15 @@
+# 依赖说明
+#
+# 本项目**不需要安装任何新包**，复用机器上已有的环境：
+#   - Python 3.12
+#   - pandas（已安装）
+#
+# 注意：本服务域名带 SNI 时会被对端断开，官方 tushare SDK 可能连接失败。
+#       audit.py 内部实现了与 Tushare SDK 完全一致的 HTTP 协议（POST JSON：
+#       api_name / token / params / fields），并直连 IP、跳过 SNI，因此无需
+#       安装 tushare 也能完成等价审计。
+#
+# 如你仍希望安装官方 SDK（可选，不安装不影响审计）：
+#   pip install tushare
+#
+# 本项目不会执行任何 pip 安装/升级/卸载操作。

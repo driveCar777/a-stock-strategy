@@ -1,0 +1,12 @@
+# 依赖说明
+#
+# 本项目不需要安装任何新包，复用机器上已有环境：
+#   - Python 3.12
+#   - pandas 3.0.1
+#   - sqlite3（Python 内置，版本 3.53.1）
+#
+# 说明：
+#   1. 本服务域名在 TLS 握手中携带 SNI 会被对端断开，官方 tushare SDK 可能连接失败。
+#      src/collectors/api_client.py 实现了与 Tushare SDK 完全一致的 HTTP 协议
+#      （JSON POST：api_name / token / params / fields），并直连 IP、跳过 SNI。
+#   2. 本项目不会执行任何 pip 安装/升级/卸载操作。

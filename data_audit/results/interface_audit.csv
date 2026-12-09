@@ -1,0 +1,202 @@
+﻿interface_name,category,permission_type,status,test_time,test_params,row_count,columns,error_type,error_message,conclusion
+stock_basic,股票资料与交易日历,基础套餐,NO_PERMISSION,2026-12-09 16:38:28,"{""exchange"": """", ""list_status"": ""L""}",0,,NO_PERMISSION,api not purchased,接口未购买
+trade_cal,股票资料与交易日历,基础套餐,NO_PERMISSION,2026-12-09 16:38:29,"{""exchange"": ""SSE"", ""start_date"": ""20261101"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+namechange,股票资料与交易日历,基础套餐,NO_PERMISSION,2026-12-09 16:38:30,"{""ts_code"": ""601398.SH"", ""start_date"": ""20260801"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+new_share,股票资料与交易日历,基础套餐,NO_PERMISSION,2026-12-09 16:38:31,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+stock_company,股票资料与交易日历,基础套餐,NO_PERMISSION,2026-12-09 16:38:32,"{""ts_code"": ""601398.SH"", ""start_date"": ""20260801"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+stk_managers,股票资料与交易日历,基础套餐,NO_PERMISSION,2026-12-09 16:38:33,"{""ts_code"": ""601398.SH"", ""start_date"": ""20260801"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+stk_rewards,股票资料与交易日历,基础套餐,NO_PERMISSION,2026-12-09 16:38:33,"{""ts_code"": ""601398.SH"", ""start_date"": ""20260801"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+bak_basic,股票资料与交易日历,基础套餐,NO_PERMISSION,2026-12-09 16:38:34,"{""ts_code"": ""601398.SH"", ""start_date"": ""20260801"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+bse_mapping,股票资料与交易日历,基础套餐,NO_PERMISSION,2026-12-09 16:38:35,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+stock_st,股票资料与交易日历,基础套餐,NO_PERMISSION,2026-12-09 16:38:36,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+st,股票资料与交易日历,基础套餐,NO_PERMISSION,2026-12-09 16:38:37,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+stock_hsgt,股票资料与交易日历,基础套餐,NO_PERMISSION,2026-12-09 16:38:38,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+hk_basic,股票资料与交易日历,基础套餐,NO_PERMISSION,2026-12-09 16:38:39,"{""exchange"": """", ""list_status"": ""L""}",0,,NO_PERMISSION,api not purchased,接口未购买
+hk_tradecal,股票资料与交易日历,基础套餐,NO_PERMISSION,2026-12-09 16:38:39,"{""exchange"": ""SSE"", ""start_date"": ""20261101"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+us_basic,股票资料与交易日历,基础套餐,NO_PERMISSION,2026-12-09 16:38:40,"{""exchange"": """", ""list_status"": ""L""}",0,,NO_PERMISSION,api not purchased,接口未购买
+us_tradecal,股票资料与交易日历,基础套餐,NO_PERMISSION,2026-12-09 16:38:41,"{""exchange"": ""SSE"", ""start_date"": ""20261101"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+daily,行情因子与市场统计,基础套餐,NO_PERMISSION,2026-12-09 16:38:42,"{""ts_code"": ""601398.SH"", ""start_date"": ""20260801"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+weekly,行情因子与市场统计,基础套餐,NO_PERMISSION,2026-12-09 16:38:43,"{""ts_code"": ""601398.SH"", ""start_date"": ""20260801"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+monthly,行情因子与市场统计,基础套餐,NO_PERMISSION,2026-12-09 16:38:43,"{""ts_code"": ""601398.SH"", ""start_date"": ""20260801"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+stk_weekly_monthly,行情因子与市场统计,基础套餐,NO_PERMISSION,2026-12-09 16:38:44,"{""ts_code"": ""601398.SH"", ""start_date"": ""20260801"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+stk_week_month_adj,行情因子与市场统计,基础套餐,NO_PERMISSION,2026-12-09 16:38:45,"{""ts_code"": ""601398.SH"", ""start_date"": ""20260801"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+adj_factor,行情因子与市场统计,基础套餐,NO_PERMISSION,2026-12-09 16:38:46,"{""ts_code"": ""601398.SH"", ""start_date"": ""20260801"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+daily_basic,行情因子与市场统计,基础套餐,NO_PERMISSION,2026-12-09 16:38:47,"{""ts_code"": ""601398.SH"", ""start_date"": ""20260801"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+bak_daily,行情因子与市场统计,基础套餐,NO_PERMISSION,2026-12-09 16:38:48,"{""ts_code"": ""601398.SH"", ""start_date"": ""20260801"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+stk_limit,行情因子与市场统计,基础套餐,NO_PERMISSION,2026-12-09 16:38:48,"{""ts_code"": ""601398.SH"", ""start_date"": ""20260801"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+suspend_d,行情因子与市场统计,基础套餐,NO_PERMISSION,2026-12-09 16:38:49,"{""ts_code"": ""601398.SH"", ""start_date"": ""20260801"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+daily_info,行情因子与市场统计,基础套餐,NO_PERMISSION,2026-12-09 16:38:50,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+sz_daily_info,行情因子与市场统计,基础套餐,NO_PERMISSION,2026-12-09 16:38:51,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+stk_factor,行情因子与市场统计,基础套餐,NO_PERMISSION,2026-12-09 16:38:52,"{""ts_code"": ""601398.SH"", ""start_date"": ""20260801"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+stk_factor_pro,行情因子与市场统计,基础套餐,NO_PERMISSION,2026-12-09 16:38:52,"{""ts_code"": ""601398.SH"", ""start_date"": ""20260801"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+stk_nineturn,行情因子与市场统计,基础套餐,NO_PERMISSION,2026-12-09 16:38:53,"{""ts_code"": ""601398.SH"", ""start_date"": ""20260801"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+cyq_perf,行情因子与市场统计,基础套餐,NO_PERMISSION,2026-12-09 16:38:54,"{""ts_code"": ""601398.SH"", ""start_date"": ""20260801"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+cyq_chips,行情因子与市场统计,基础套餐,NO_PERMISSION,2026-12-09 16:38:55,"{""ts_code"": ""601398.SH"", ""start_date"": ""20260801"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+stk_ah_comparison,行情因子与市场统计,基础套餐,NO_PERMISSION,2026-12-09 16:38:56,"{""ts_code"": ""601398.SH"", ""start_date"": ""20260801"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+index_basic,指数与行业,基础套餐,NO_PERMISSION,2026-12-09 16:38:57,"{""exchange"": """", ""list_status"": ""L""}",0,,NO_PERMISSION,api not purchased,接口未购买
+index_daily,指数与行业,基础套餐,NO_PERMISSION,2026-12-09 16:38:58,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+index_weekly,指数与行业,基础套餐,NO_PERMISSION,2026-12-09 16:38:58,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+index_monthly,指数与行业,基础套餐,NO_PERMISSION,2026-12-09 16:38:59,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+index_dailybasic,指数与行业,基础套餐,NO_PERMISSION,2026-12-09 16:39:00,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+index_weight,指数与行业,基础套餐,NO_PERMISSION,2026-12-09 16:39:01,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+index_classify,指数与行业,基础套餐,NO_PERMISSION,2026-12-09 16:39:02,"{""exchange"": """", ""list_status"": ""L""}",0,,NO_PERMISSION,api not purchased,接口未购买
+index_member_all,指数与行业,基础套餐,NO_PERMISSION,2026-12-09 16:39:03,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+idx_factor_pro,指数与行业,基础套餐,NO_PERMISSION,2026-12-09 16:39:04,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+idx_anns,指数与行业,基础套餐,NO_PERMISSION,2026-12-09 16:39:05,"{""ts_code"": ""601398.SH"", ""start_date"": ""20260801"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+sw_daily,指数与行业,基础套餐,NO_PERMISSION,2026-12-09 16:39:05,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+ci_daily,指数与行业,基础套餐,NO_PERMISSION,2026-12-09 16:39:06,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+ci_index_member,指数与行业,基础套餐,NO_PERMISSION,2026-12-09 16:39:07,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+index_global,指数与行业,基础套餐,NO_PERMISSION,2026-12-09 16:39:08,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+vix_index,指数与行业,基础套餐,NO_PERMISSION,2026-12-09 16:39:08,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+mkt_idx_bmk,指数与行业,基础套餐,NO_PERMISSION,2026-12-09 16:39:09,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+income,财务报表与业绩,基础套餐,NO_PERMISSION,2026-12-09 16:39:10,"{""ts_code"": ""601398.SH"", ""start_date"": ""20260801"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+income_vip,财务报表与业绩,基础套餐,NO_PERMISSION,2026-12-09 16:39:11,"{""ts_code"": ""601398.SH"", ""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+balancesheet,财务报表与业绩,基础套餐,NO_PERMISSION,2026-12-09 16:39:11,"{""ts_code"": ""601398.SH"", ""start_date"": ""20260801"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+balancesheet_vip,财务报表与业绩,基础套餐,NO_PERMISSION,2026-12-09 16:39:12,"{""ts_code"": ""601398.SH"", ""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+cashflow,财务报表与业绩,基础套餐,NO_PERMISSION,2026-12-09 16:39:13,"{""ts_code"": ""601398.SH"", ""start_date"": ""20260801"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+cashflow_vip,财务报表与业绩,基础套餐,NO_PERMISSION,2026-12-09 16:39:14,"{""ts_code"": ""601398.SH"", ""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+forecast,财务报表与业绩,基础套餐,NO_PERMISSION,2026-12-09 16:39:15,"{""ts_code"": ""601398.SH"", ""start_date"": ""20260801"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+forecast_vip,财务报表与业绩,基础套餐,NO_PERMISSION,2026-12-09 16:39:15,"{""ts_code"": ""601398.SH"", ""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+express,财务报表与业绩,基础套餐,NO_PERMISSION,2026-12-09 16:39:16,"{""ts_code"": ""601398.SH"", ""start_date"": ""20260801"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+express_vip,财务报表与业绩,基础套餐,NO_PERMISSION,2026-12-09 16:39:17,"{""ts_code"": ""601398.SH"", ""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+dividend,财务报表与业绩,基础套餐,NO_PERMISSION,2026-12-09 16:39:18,"{""ts_code"": ""601398.SH"", ""start_date"": ""20260801"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+fina_indicator,财务报表与业绩,基础套餐,NO_PERMISSION,2026-12-09 16:39:19,"{""ts_code"": ""601398.SH"", ""start_date"": ""20260801"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+fina_indicator_vip,财务报表与业绩,基础套餐,NO_PERMISSION,2026-12-09 16:39:20,"{""ts_code"": ""601398.SH"", ""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+fina_audit,财务报表与业绩,基础套餐,NO_PERMISSION,2026-12-09 16:39:20,"{""ts_code"": ""601398.SH"", ""start_date"": ""20260801"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+fina_mainbz,财务报表与业绩,基础套餐,NO_PERMISSION,2026-12-09 16:39:21,"{""ts_code"": ""601398.SH"", ""start_date"": ""20260801"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+fina_mainbz_vip,财务报表与业绩,基础套餐,NO_PERMISSION,2026-12-09 16:39:22,"{""ts_code"": ""601398.SH"", ""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+disclosure_date,财务报表与业绩,基础套餐,NO_PERMISSION,2026-12-09 16:39:23,"{""ts_code"": ""601398.SH"", ""start_date"": ""20260801"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+top10_holders,股东交易与融资融券,基础套餐,NO_PERMISSION,2026-12-09 16:39:24,"{""ts_code"": ""601398.SH"", ""start_date"": ""20260801"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+top10_floatholders,股东交易与融资融券,基础套餐,NO_PERMISSION,2026-12-09 16:39:24,"{""ts_code"": ""601398.SH"", ""start_date"": ""20260801"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+pledge_stat,股东交易与融资融券,基础套餐,NO_PERMISSION,2026-12-09 16:39:25,"{""ts_code"": ""601398.SH"", ""start_date"": ""20260801"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+pledge_detail,股东交易与融资融券,基础套餐,NO_PERMISSION,2026-12-09 16:39:26,"{""ts_code"": ""601398.SH"", ""start_date"": ""20260801"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+repurchase,股东交易与融资融券,基础套餐,NO_PERMISSION,2026-12-09 16:39:27,"{""ts_code"": ""601398.SH"", ""start_date"": ""20260801"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+share_float,股东交易与融资融券,基础套餐,NO_PERMISSION,2026-12-09 16:39:27,"{""ts_code"": ""601398.SH"", ""start_date"": ""20260801"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+block_trade,股东交易与融资融券,基础套餐,NO_PERMISSION,2026-12-09 16:39:28,"{""ts_code"": ""601398.SH"", ""start_date"": ""20260801"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+stk_holdernumber,股东交易与融资融券,基础套餐,NO_PERMISSION,2026-12-09 16:39:29,"{""ts_code"": ""601398.SH"", ""start_date"": ""20260801"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+stk_holdertrade,股东交易与融资融券,基础套餐,NO_PERMISSION,2026-12-09 16:39:30,"{""ts_code"": ""601398.SH"", ""start_date"": ""20260801"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+margin,股东交易与融资融券,基础套餐,NO_PERMISSION,2026-12-09 16:39:31,"{""ts_code"": ""601398.SH"", ""start_date"": ""20260801"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+margin_detail,股东交易与融资融券,基础套餐,NO_PERMISSION,2026-12-09 16:39:32,"{""ts_code"": ""601398.SH"", ""start_date"": ""20260801"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+margin_secs,股东交易与融资融券,基础套餐,NO_PERMISSION,2026-12-09 16:39:33,"{""ts_code"": ""601398.SH"", ""start_date"": ""20260801"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+slb_len,股东交易与融资融券,基础套餐,NO_PERMISSION,2026-12-09 16:39:33,"{""ts_code"": ""601398.SH"", ""start_date"": ""20260801"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+hk_hold,股东交易与融资融券,基础套餐,NO_PERMISSION,2026-12-09 16:39:34,"{""ts_code"": ""601398.SH"", ""start_date"": ""20260801"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+ccass_hold_detail,股东交易与融资融券,基础套餐,NO_PERMISSION,2026-12-09 16:39:35,"{""ts_code"": ""601398.SH"", ""start_date"": ""20260801"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+hsgt_top10,股东交易与融资融券,基础套餐,NO_PERMISSION,2026-12-09 16:39:36,"{""ts_code"": ""601398.SH"", ""start_date"": ""20260801"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+moneyflow,资金流向,基础套餐,NO_PERMISSION,2026-12-09 16:39:37,"{""ts_code"": ""601398.SH"", ""start_date"": ""20260801"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+moneyflow_ths,资金流向,基础套餐,NO_PERMISSION,2026-12-09 16:39:38,"{""ts_code"": ""601398.SH"", ""start_date"": ""20260801"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+moneyflow_dc,资金流向,基础套餐,NO_PERMISSION,2026-12-09 16:39:39,"{""ts_code"": ""601398.SH"", ""start_date"": ""20260801"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+moneyflow_cnt_ths,资金流向,基础套餐,NO_PERMISSION,2026-12-09 16:39:40,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+moneyflow_ind_ths,资金流向,基础套餐,NO_PERMISSION,2026-12-09 16:39:40,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+moneyflow_ind_dc,资金流向,基础套餐,NO_PERMISSION,2026-12-09 16:39:41,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+moneyflow_mkt_dc,资金流向,基础套餐,NO_PERMISSION,2026-12-09 16:39:42,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+moneyflow_hsgt,资金流向,基础套餐,NO_PERMISSION,2026-12-09 16:39:43,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+ths_index,板块题材与热榜,基础套餐,NO_PERMISSION,2026-12-09 16:39:44,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+ths_daily,板块题材与热榜,基础套餐,NO_PERMISSION,2026-12-09 16:39:44,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+ths_member,板块题材与热榜,基础套餐,NO_PERMISSION,2026-12-09 16:39:45,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+ths_hot,板块题材与热榜,基础套餐,NO_PERMISSION,2026-12-09 16:39:46,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+dc_index,板块题材与热榜,基础套餐,NO_PERMISSION,2026-12-09 16:39:47,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+dc_daily,板块题材与热榜,基础套餐,NO_PERMISSION,2026-12-09 16:39:47,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+dc_member,板块题材与热榜,基础套餐,NO_PERMISSION,2026-12-09 16:39:48,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+dc_concept,板块题材与热榜,基础套餐,NO_PERMISSION,2026-12-09 16:39:49,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+dc_concept_cons,板块题材与热榜,基础套餐,NO_PERMISSION,2026-12-09 16:39:50,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+dc_hot,板块题材与热榜,基础套餐,NO_PERMISSION,2026-12-09 16:39:51,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+tdx_index,板块题材与热榜,基础套餐,NO_PERMISSION,2026-12-09 16:39:52,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+tdx_daily,板块题材与热榜,基础套餐,NO_PERMISSION,2026-12-09 16:39:53,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+tdx_member,板块题材与热榜,基础套餐,NO_PERMISSION,2026-12-09 16:39:53,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+kpl_list,板块题材与热榜,基础套餐,NO_PERMISSION,2026-12-09 16:39:54,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+kpl_concept_cons,板块题材与热榜,基础套餐,NO_PERMISSION,2026-12-09 16:39:55,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+top_list,龙虎榜涨跌停与市场动向,基础套餐,NO_PERMISSION,2026-12-09 16:39:56,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+top_inst,龙虎榜涨跌停与市场动向,基础套餐,NO_PERMISSION,2026-12-09 16:39:57,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+hm_list,龙虎榜涨跌停与市场动向,基础套餐,NO_PERMISSION,2026-12-09 16:39:57,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+hm_detail,龙虎榜涨跌停与市场动向,基础套餐,NO_PERMISSION,2026-12-09 16:39:58,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+limit_list_ths,龙虎榜涨跌停与市场动向,基础套餐,NO_PERMISSION,2026-12-09 16:39:59,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+limit_list_d,龙虎榜涨跌停与市场动向,基础套餐,NO_PERMISSION,2026-12-09 16:40:00,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+limit_step,龙虎榜涨跌停与市场动向,基础套餐,NO_PERMISSION,2026-12-09 16:40:01,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+limit_cpt_list,龙虎榜涨跌停与市场动向,基础套餐,NO_PERMISSION,2026-12-09 16:40:01,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+stk_shock,龙虎榜涨跌停与市场动向,基础套餐,NO_PERMISSION,2026-12-09 16:40:03,"{""ts_code"": ""601398.SH"", ""start_date"": ""20260801"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+stk_high_shock,龙虎榜涨跌停与市场动向,基础套餐,NO_PERMISSION,2026-12-09 16:40:04,"{""ts_code"": ""601398.SH"", ""start_date"": ""20260801"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+stk_alert,龙虎榜涨跌停与市场动向,基础套餐,NO_PERMISSION,2026-12-09 16:40:05,"{""ts_code"": ""601398.SH"", ""start_date"": ""20260801"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+report_rc,龙虎榜涨跌停与市场动向,基础套餐,NO_PERMISSION,2026-12-09 16:40:05,"{""ts_code"": ""601398.SH"", ""start_date"": ""20260801"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+broker_recommend,龙虎榜涨跌停与市场动向,基础套餐,NO_PERMISSION,2026-12-09 16:40:06,"{""ts_code"": ""601398.SH"", ""start_date"": ""20260801"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+stk_surv,龙虎榜涨跌停与市场动向,基础套餐,NO_PERMISSION,2026-12-09 16:40:07,"{""ts_code"": ""601398.SH"", ""start_date"": ""20260801"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+fund_basic,基金与ETF,基础套餐,NO_PERMISSION,2026-12-09 16:40:08,"{""exchange"": """", ""list_status"": ""L""}",0,,NO_PERMISSION,api not purchased,接口未购买
+fund_company,基金与ETF,基础套餐,NO_PERMISSION,2026-12-09 16:40:09,"{""exchange"": """", ""list_status"": ""L""}",0,,NO_PERMISSION,api not purchased,接口未购买
+fund_manager,基金与ETF,基础套餐,NO_PERMISSION,2026-12-09 16:40:09,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+fund_daily,基金与ETF,基础套餐,NO_PERMISSION,2026-12-09 16:40:10,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+fund_adj,基金与ETF,基础套餐,NO_PERMISSION,2026-12-09 16:40:11,"{""ts_code"": ""601398.SH"", ""start_date"": ""20260801"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+fund_nav,基金与ETF,基础套餐,NO_PERMISSION,2026-12-09 16:40:12,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+fund_div,基金与ETF,基础套餐,NO_PERMISSION,2026-12-09 16:40:13,"{""ts_code"": ""601398.SH"", ""start_date"": ""20260801"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+fund_portfolio,基金与ETF,基础套餐,NO_PERMISSION,2026-12-09 16:40:13,"{""ts_code"": ""601398.SH"", ""start_date"": ""20260801"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+fund_factor_pro,基金与ETF,基础套餐,NO_PERMISSION,2026-12-09 16:40:14,"{""ts_code"": ""601398.SH"", ""start_date"": ""20260801"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+fund_share,基金与ETF,基础套餐,NO_PERMISSION,2026-12-09 16:40:15,"{""ts_code"": ""601398.SH"", ""start_date"": ""20260801"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+etf_basic,基金与ETF,基础套餐,NO_PERMISSION,2026-12-09 16:40:16,"{""exchange"": """", ""list_status"": ""L""}",0,,NO_PERMISSION,api not purchased,接口未购买
+etf_index,基金与ETF,基础套餐,NO_PERMISSION,2026-12-09 16:40:16,"{""ts_code"": ""601398.SH"", ""start_date"": ""20260801"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+etf_share_size,基金与ETF,基础套餐,NO_PERMISSION,2026-12-09 16:40:17,"{""ts_code"": ""601398.SH"", ""start_date"": ""20260801"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+etf_limit,基金与ETF,基础套餐,NO_PERMISSION,2026-12-09 16:40:18,"{""ts_code"": ""601398.SH"", ""start_date"": ""20260801"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+etf_sh_cons,基金与ETF,基础套餐,NO_PERMISSION,2026-12-09 16:40:19,"{""ts_code"": ""601398.SH"", ""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+etf_sz_cons,基金与ETF,基础套餐,NO_PERMISSION,2026-12-09 16:40:20,"{""ts_code"": ""601398.SH"", ""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+fut_basic,期货期权贵金属外汇,基础套餐,NO_PERMISSION,2026-12-09 16:40:20,"{""exchange"": """", ""list_status"": ""L""}",0,,NO_PERMISSION,api not purchased,接口未购买
+fut_trade_cal,期货期权贵金属外汇,基础套餐,NO_PERMISSION,2026-12-09 16:40:21,"{""exchange"": ""SSE"", ""start_date"": ""20261101"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+fut_daily,期货期权贵金属外汇,基础套餐,NO_PERMISSION,2026-12-09 16:40:22,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+fut_daily_adj,期货期权贵金属外汇,基础套餐,NO_PERMISSION,2026-12-09 16:40:23,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+fut_holding,期货期权贵金属外汇,基础套餐,NO_PERMISSION,2026-12-09 16:40:24,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+fut_wsr,期货期权贵金属外汇,基础套餐,NO_PERMISSION,2026-12-09 16:40:25,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+fut_settle,期货期权贵金属外汇,基础套餐,NO_PERMISSION,2026-12-09 16:40:25,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+fut_index_daily,期货期权贵金属外汇,基础套餐,NO_PERMISSION,2026-12-09 16:40:26,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+fut_mapping,期货期权贵金属外汇,基础套餐,NO_PERMISSION,2026-12-09 16:40:27,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+fut_weekly_detail,期货期权贵金属外汇,基础套餐,NO_PERMISSION,2026-12-09 16:40:28,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+fut_weekly_monthly,期货期权贵金属外汇,基础套餐,NO_PERMISSION,2026-12-09 16:40:29,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+ft_limit,期货期权贵金属外汇,基础套餐,NO_PERMISSION,2026-12-09 16:40:29,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+opt_basic,期货期权贵金属外汇,基础套餐,NO_PERMISSION,2026-12-09 16:40:30,"{""exchange"": """", ""list_status"": ""L""}",0,,NO_PERMISSION,api not purchased,接口未购买
+opt_daily,期货期权贵金属外汇,基础套餐,NO_PERMISSION,2026-12-09 16:40:31,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+sge_basic,期货期权贵金属外汇,基础套餐,NO_PERMISSION,2026-12-09 16:40:32,"{""exchange"": """", ""list_status"": ""L""}",0,,NO_PERMISSION,api not purchased,接口未购买
+sge_daily,期货期权贵金属外汇,基础套餐,NO_PERMISSION,2026-12-09 16:40:32,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+fx_obasic,期货期权贵金属外汇,基础套餐,NO_PERMISSION,2026-12-09 16:40:33,"{""exchange"": """", ""list_status"": ""L""}",0,,NO_PERMISSION,api not purchased,接口未购买
+fx_daily,期货期权贵金属外汇,基础套餐,NO_PERMISSION,2026-12-09 16:40:34,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+cb_basic,债券与可转债,基础套餐,NO_PERMISSION,2026-12-09 16:40:35,"{""exchange"": """", ""list_status"": ""L""}",0,,NO_PERMISSION,api not purchased,接口未购买
+cb_daily,债券与可转债,基础套餐,NO_PERMISSION,2026-12-09 16:40:36,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+cb_issue,债券与可转债,基础套餐,NO_PERMISSION,2026-12-09 16:40:37,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+cb_call,债券与可转债,基础套餐,NO_PERMISSION,2026-12-09 16:40:37,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+cb_factor_pro,债券与可转债,基础套餐,NO_PERMISSION,2026-12-09 16:40:38,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+cb_rate,债券与可转债,基础套餐,NO_PERMISSION,2026-12-09 16:40:39,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+cb_rating,债券与可转债,基础套餐,NO_PERMISSION,2026-12-09 16:40:40,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+cb_share,债券与可转债,基础套餐,NO_PERMISSION,2026-12-09 16:40:40,"{""ts_code"": ""601398.SH"", ""start_date"": ""20260801"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+top10_cb_holders,债券与可转债,基础套餐,NO_PERMISSION,2026-12-09 16:40:41,"{""ts_code"": ""601398.SH"", ""start_date"": ""20260801"", ""end_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+bc_bestotcqt,债券与可转债,基础套餐,NO_PERMISSION,2026-12-09 16:40:42,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+bc_otcqt,债券与可转债,基础套餐,NO_PERMISSION,2026-12-09 16:40:43,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+bond_blk,债券与可转债,基础套餐,NO_PERMISSION,2026-12-09 16:40:44,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+bond_blk_detail,债券与可转债,基础套餐,NO_PERMISSION,2026-12-09 16:40:45,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+repo_daily,债券与可转债,基础套餐,NO_PERMISSION,2026-12-09 16:40:45,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+eco_cal,宏观经济与利率,基础套餐,NO_PERMISSION,2026-12-09 16:40:46,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+cn_schedule,宏观经济与利率,基础套餐,NO_PERMISSION,2026-12-09 16:40:47,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+cn_gdp,宏观经济与利率,基础套餐,NO_PERMISSION,2026-12-09 16:40:48,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+cn_cpi,宏观经济与利率,基础套餐,NO_PERMISSION,2026-12-09 16:40:49,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+cn_ppi,宏观经济与利率,基础套餐,NO_PERMISSION,2026-12-09 16:40:49,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+cn_m,宏观经济与利率,基础套餐,NO_PERMISSION,2026-12-09 16:40:50,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+sf_month,宏观经济与利率,基础套餐,NO_PERMISSION,2026-12-09 16:40:51,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+cn_pmi,宏观经济与利率,基础套餐,NO_PERMISSION,2026-12-09 16:40:52,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+shibor,宏观经济与利率,基础套餐,NO_PERMISSION,2026-12-09 16:40:52,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+shibor_quote,宏观经济与利率,基础套餐,NO_PERMISSION,2026-12-09 16:40:53,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+shibor_lpr,宏观经济与利率,基础套餐,NO_PERMISSION,2026-12-09 16:40:54,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+libor,宏观经济与利率,基础套餐,NO_PERMISSION,2026-12-09 16:40:55,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+hibor,宏观经济与利率,基础套餐,NO_PERMISSION,2026-12-09 16:40:56,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+wz_index,宏观经济与利率,基础套餐,NO_PERMISSION,2026-12-09 16:40:56,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+gz_index,宏观经济与利率,基础套餐,NO_PERMISSION,2026-12-09 16:40:57,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+us_tycr,宏观经济与利率,基础套餐,NO_PERMISSION,2026-12-09 16:40:58,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+us_trycr,宏观经济与利率,基础套餐,NO_PERMISSION,2026-12-09 16:40:59,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+us_tbr,宏观经济与利率,基础套餐,NO_PERMISSION,2026-12-09 16:40:59,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+us_tltr,宏观经济与利率,基础套餐,NO_PERMISSION,2026-12-09 16:41:00,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+us_trltr,宏观经济与利率,基础套餐,NO_PERMISSION,2026-12-09 16:41:01,"{""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+stk_account_old,已停用,基础套餐,NO_PERMISSION,2026-12-09 16:41:02,"{""ts_code"": ""601398.SH"", ""trade_date"": ""20261208""}",0,,NO_PERMISSION,api not purchased,接口未购买
+stk_auction,集合竞价,单独购买,PASS,2026-12-09 16:41:03,"{""ts_code"": ""601398.SH"", ""trade_date"": ""20261208""}",1,"ts_code,trade_date,vol,price,amount,pre_close,turnover_rate,volume_ratio,float_share",,,调用成功且有数据
+stk_auction_o,集合竞价,单独购买,PASS,2026-12-09 16:41:04,"{""trade_date"": ""20261208""}",5583,"ts_code,trade_date,close,open,high,low,vol,amount,vwap",,,调用成功且有数据
+stk_auction_c,集合竞价,单独购买,PASS,2026-12-09 16:41:05,"{""trade_date"": ""20261208""}",5583,"ts_code,trade_date,close,open,high,low,vol,amount,vwap",,,调用成功且有数据
+rt_min,实时分钟,单独购买,EMPTY,2026-12-09 16:41:07,"{""ts_code"": ""601398.SH"", ""freq"": ""1MIN""}",0,,BIZ_ERROR,暂无符合当前交易时段的最新分钟行情，请稍后再试,接口有权限，但当前时点无数据
+rt_etf_min,ETF实时分钟,单独购买,NO_PERMISSION,2026-12-09 16:41:08,"{""ts_code"": ""510300.SH"", ""freq"": ""1MIN""}",0,,NO_PERMISSION,api not purchased,接口未购买
+rt_etf_min_daily,ETF实时分钟,单独购买,NO_PERMISSION,2026-12-09 16:41:09,"{""ts_code"": ""510300.SH""}",0,,NO_PERMISSION,api not purchased,接口未购买
+stk_mins,历史分钟,单独购买,PASS,2026-12-09 16:41:10,"{""ts_code"": ""601398.SH"", ""freq"": ""1min"", ""start_date"": ""2026-01-05 09:00:00"", ""end_date"": ""2026-12-08 15:30:00""}",8000,"ts_code,trade_time,open,close,high,low,vol,amount",,,调用成功且有数据
+hk_daily,港股日线,单独购买,NO_PERMISSION,2026-12-09 16:41:13,"{""ts_code"": ""00700.HK"", ""start_date"": ""20260801"", ""end_date"": ""20260830""}",0,,NO_PERMISSION,api not purchased,接口未购买
+hk_adjfactor,港股日线,单独购买,NO_PERMISSION,2026-12-09 16:41:15,"{""ts_code"": ""00700.HK"", ""start_date"": ""20260801"", ""end_date"": ""20260830""}",0,,NO_PERMISSION,api not purchased,接口未购买
+news,新闻资讯,单独购买,NO_PERMISSION,2026-12-09 16:41:16,"{""start_date"": ""2026-08-30 09:00:00"", ""end_date"": ""2026-08-30 10:00:00"", ""src"": ""sina""}",0,,NO_PERMISSION,api not purchased,接口未购买
+major_news,新闻资讯,单独购买,NO_PERMISSION,2026-12-09 16:41:17,"{""start_date"": ""2026-08-30 09:00:00"", ""end_date"": ""2026-08-30 18:00:00""}",0,,NO_PERMISSION,api not purchased,接口未购买
+cctv_news,新闻资讯,单独购买,NO_PERMISSION,2026-12-09 16:41:18,"{""start_date"": ""2026-08-30 09:00:00"", ""end_date"": ""2026-08-30 18:00:00""}",0,,NO_PERMISSION,api not purchased,接口未购买
