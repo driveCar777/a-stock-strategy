@@ -7,7 +7,8 @@
 ```
 .
 ├── data_audit/          Tushare 兼容数据服务的 Token 权限审计
-└── stock_strategy/      单股策略追踪系统的数据底座 + 行为分析引擎
+├── stock_strategy/      单股策略追踪系统的数据底座 + 行为分析引擎
+└── advisor_follow/      投顾跟单项目（信号采集 → 策略判断 → 回测 → GUI → 推送）
 ```
 
 ## 一、`data_audit/` —— 接口权限审计

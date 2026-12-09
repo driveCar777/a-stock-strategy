@@ -57,9 +57,10 @@ credentials*
 Thumbs.db
 desktop.ini
 
-# ========== 报告不排除（需要入库）==========
+# ========== 报告与数据样本不排除（需要入库）==========
 !stock_strategy/reports/**
 !data_audit/results/**
+!advisor_follow/data_samples/**
 
 # ========== 根目录历史探索脚本（已失效，不纳入仓库）==========
 # 只保留仓库级 README 与 .gitignore
