@@ -93,3 +93,7 @@ advisor_data/
 # 审计映射清单（需入库）
 !docs/advisor_decision_system/*.csv
 
+
+# ========== 阶段2 研究输出（可重新生成）==========
+research/output/
+
