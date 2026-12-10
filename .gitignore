@@ -72,6 +72,8 @@ desktop.ini
 reports/audit/file_manifest.csv
 reports/audit/zip_contents_sample.csv
 reports/audit/extracted_coverage.csv
+# 审计文档目录内的 CSV 证据（小文件，需入库）
+!docs/data_audit/**/reports/*.csv
 
 # ========== 根目录历史探索脚本（已失效，不纳入仓库）==========
 # 只保留仓库级 README 与 .gitignore

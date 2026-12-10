@@ -1,0 +1,6 @@
+﻿date,stock,A_rows,B_rows,aligned,ohlc_diff,vol_diff,amount_diff,identical
+2025-01-02,sz000001,241,241,241,0,0,0,True
+2023-06-15,sz000001,241,241,241,0,0,0,True
+2018-03-05,sz000001,241,241,241,0,0,0,True
+2015-06-15,sz000001,241,241,241,0,0,0,True
+2010-06-15,sz000001,0,0,0,0,0,0,False
