@@ -18,7 +18,9 @@ KEYS = os.environ.get('MOECT_KEYS', 'C:/Users/<USER>/AppData/Local/Moect/archive
 WATCH = ['25984983007434961@openim', 'filehelper']
 VALID = ('000', '001', '002', '003', '600', '601', '603', '605')
 RE_CODE = re.compile(r'[⭕\[【]\s*#?\s*(\d{6})\s*】')
-RE_PAIR = re.compile(r'【\s*([\u4e00-\u9fa5A-Za-z]{2,8})\s+(\d{6})\s*】')
+# 名称+代码，名称与代码之间空格可有可无（2026-12-10 投顾改为无空格格式）
+RE_PAIR = re.compile(r'【\s*([\u4e00-\u9fa5A-Za-z]{2,8})\s*(\d{6})\s*】')
+# 代码+名称，同样兼容有无空格
 RE_PAIR2 = re.compile(r'【\s*(\d{6})\s*([\u4e00-\u9fa5A-Za-z]{2,8})\s*】')
 RE_DATE = re.compile(r'(\d{1,2})月(\d{1,2})[日号]')
 
@@ -65,6 +67,15 @@ def read_recent(days=2):
             codes = list(dict.fromkeys(codes))
             if codes:
                 out.append((datetime.datetime.fromtimestamp(ct), codes, txt[:400]))
+            elif re.search(r'\d{6}', txt):
+                # 消息里有6位数字但没解析出代码 —— 可能是格式变了，记录待查
+                try:
+                    with open(os.path.join(WS, 'parse_warnings.log'), 'a', encoding='utf-8') as wf:
+                        wf.write('[%s] 未能解析: %s\n' %
+                                 (datetime.datetime.fromtimestamp(ct).strftime('%Y-%m-%d %H:%M:%S'),
+                                  txt[:300].replace('\n', ' | ')))
+                except Exception:
+                    pass
     out.sort()
     return out
 
