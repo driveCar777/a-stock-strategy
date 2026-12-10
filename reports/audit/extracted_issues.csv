@@ -1,0 +1,15 @@
+﻿dataset,file,dup,bad_ohlc,nulls,neg_vol
+auction_oc,2015.parquet,665223,0,0,0
+auction_oc,2016.parquet,702362,1806,0,0
+auction_oc,2017.parquet,798802,2336,0,0
+auction_oc,2018.parquet,856825,0,0,0
+auction_oc,2019.parquet,888358,0,0,0
+auction_oc,2020.parquet,948808,0,0,0
+auction_oc,2021.parquet,1063901,0,0,0
+auction_oc,2022.parquet,1162113,0,0,0
+auction_oc,2023.parquet,1236774,0,0,0
+auction_oc,2024.parquet,1284592,0,0,0
+auction_oc,2025.parquet,1315302,0,0,0
+auction_oc,2026.parquet,1227093,0,0,0
+auction_open,2016.parquet,0,1806,0,0
+auction_open,2017.parquet,0,2336,0,0

@@ -61,6 +61,17 @@ desktop.ini
 !stock_strategy/reports/**
 !data_audit/results/**
 !advisor_follow/data_samples/**
+# 审计结果（小而重要）
+!reports/audit/trading_calendar.csv
+!reports/audit/calendar_conflicts.csv
+!reports/audit/dataset_inventory.csv
+!reports/audit/invalid_records.csv
+!reports/audit/duplicate_records.csv
+!reports/audit/extracted_issues.csv
+# 大清单/抽样文件（可重新生成，不入库）
+reports/audit/file_manifest.csv
+reports/audit/zip_contents_sample.csv
+reports/audit/extracted_coverage.csv
 
 # ========== 根目录历史探索脚本（已失效，不纳入仓库）==========
 # 只保留仓库级 README 与 .gitignore
