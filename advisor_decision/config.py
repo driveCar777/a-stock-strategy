@@ -11,26 +11,59 @@ LOG_DIR = os.path.join(DATA_DIR, 'logs')
 
 # ---------- 密钥（只读环境变量）----------
 # 标准名称：DEEPSEEK_API_KEY
-# 兼容名称：DeepseekAPI（用户实际配置的名称，Windows 环境变量名不区分大小写，
-#           但两者是不同名字，因此按优先级依次尝试）
+# 兼容名称：DeepseekAPI（用户实际配置的名称）
+#           DEEPSEEK_KEY（历史别名）
+# 优先级：环境变量 > Windows 用户注册表（兜底，解决"进程早于变量设置启动"问题）
 DEEPSEEK_KEY_NAMES = ('DEEPSEEK_API_KEY', 'DeepseekAPI', 'DEEPSEEK_KEY')
+
+_REGISTRY_CACHE = {'done': False, 'name': None, 'value': ''}
+
+
+def _read_registry_key():
+    """从 HKCU\\Environment 兜底读取（仅在环境变量都没有时使用）
+
+    不打印、不记录任何值内容。
+    """
+    if _REGISTRY_CACHE['done']:
+        return _REGISTRY_CACHE['value'], _REGISTRY_CACHE['name']
+    _REGISTRY_CACHE['done'] = True
+    try:
+        import winreg
+        with winreg.OpenKey(winreg.HKEY_CURRENT_USER, 'Environment') as k:
+            for name in DEEPSEEK_KEY_NAMES:
+                try:
+                    v, _ = winreg.QueryValueEx(k, name)
+                    if isinstance(v, str) and v.strip():
+                        _REGISTRY_CACHE['value'] = v.strip()
+                        _REGISTRY_CACHE['name'] = name + '(registry)'
+                        break
+                except FileNotFoundError:
+                    continue
+    except Exception:
+        pass
+    return _REGISTRY_CACHE['value'], _REGISTRY_CACHE['name']
 
 
 def get_deepseek_key():
-    """DeepSeek API Key，只从环境变量读取（多个候选名，取第一个非空）"""
+    """DeepSeek API Key：环境变量优先，注册表兜底
+
+    返回空字符串表示未配置。绝不打印/记录值。
+    """
     for name in DEEPSEEK_KEY_NAMES:
         v = os.environ.get(name, '').strip()
         if v:
             return v
-    return ''
+    v, _ = _read_registry_key()
+    return v or ''
 
 
 def get_deepseek_key_source():
-    """返回实际使用的环境变量名（用于诊断，不返回值）"""
+    """返回 Key 的来源描述（变量名或 'xxx(registry)'），不返回值"""
     for name in DEEPSEEK_KEY_NAMES:
         if os.environ.get(name, '').strip():
             return name
-    return None
+    _, rname = _read_registry_key()
+    return rname
 
 
 def has_deepseek():

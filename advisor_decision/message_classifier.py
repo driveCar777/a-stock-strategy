@@ -68,6 +68,11 @@ def classify(raw_text, codes, msg_time):
         tm = msg_time.time() if msg_time else None
         in_window = (tm is not None and RECO_WINDOW[0] <= tm <= RECO_WINDOW[1])
         reasons.append('标题含"强势股票收到了吗"')
+        # 关键：有推荐标题但解析出 0 只股票 -> 必须告警，不能当作有效推荐
+        if n_codes == 0:
+            reasons.append('⚠️ 有推荐标题但解析出 0 只股票（可能是代码格式异常/解析失败），需人工确认')
+            return dict(type=UNKNOWN, confidence='low',
+                        reasons=reasons, needs_review=True)
         if in_window:
             reasons.append('发送时间 %s 在推荐窗口 09:00-09:45 内' % tm.strftime('%H:%M'))
             return dict(type=RECOMMENDATION, confidence='high',
