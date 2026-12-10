@@ -178,14 +178,14 @@ def main():
     print('\n[4] L1 文件数量')
     d_now = walk_stats(DST, with_hash=False)
     d_files = len(d_now)
-    # 源应迁移数 = 源总数 - 排除数
+    # 注意：walk_stats 已排除广告文件，s_files 就是应迁移数
     excl_files = 0
     for cur, dirs, fs in os.walk(SRC):
         for f in fs:
             p = os.path.join(cur, f)
             if is_excluded(os.path.relpath(p, SRC)):
                 excl_files += 1
-    expect_files = s_files - excl_files
+    expect_files = s_files
     add(7, '目标文件数 = 源(排除后)', d_files == expect_files,
         '目标 %d, 预期 %d (源 %d - 排除 %d)'
         % (d_files, expect_files, s_files, excl_files))
@@ -199,7 +199,7 @@ def main():
             p = os.path.join(cur, f)
             if is_excluded(os.path.relpath(p, SRC)):
                 excl_bytes += os.path.getsize(p)
-    expect_bytes = s_bytes - excl_bytes
+    expect_bytes = s_bytes
     add(8, '目标总字节 = 源(排除后)', d_bytes == expect_bytes,
         '%.2f GB vs %.2f GB (差 %d 字节)'
         % (d_bytes / 1024**3, expect_bytes / 1024**3, expect_bytes - d_bytes))
