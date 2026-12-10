@@ -87,3 +87,12 @@ reports/audit/extracted_coverage.csv
 /*.png
 /*.lnk
 
+
+# ========== 审计材料唯一归档位置：docs/data_audit/ ==========
+# 以下为本地工作副本，不入库
+reports/audit/*.txt
+reports/audit/source_unification_*.md
+stock_strategy/scripts/gen_AB_diff.py
+stock_strategy/scripts/verify_*.py
+stock_strategy/scripts/audit_*.py
+stock_strategy/scripts/fix_calendar_labels.py
