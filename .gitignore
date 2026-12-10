@@ -85,3 +85,11 @@ reports/audit/extracted_coverage.csv
 /*.png
 /*.lnk
 
+
+# ==========  Advisor 运行数据（数据库/日志）==========
+advisor_data/
+
+
+# 审计映射清单（需入库）
+!docs/advisor_decision_system/*.csv
+

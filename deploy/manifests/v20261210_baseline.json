@@ -1,0 +1,72 @@
+{
+  "tag": "v20261210_baseline",
+  "created_at": "2026-12-10T12:52:31.710296",
+  "source": "prod",
+  "files": [
+    {
+      "path": "wechat_gui.py",
+      "sha256": "a45771196b8921f002d9db7222943705ae9907413c057b7824ada27e939c8bcc",
+      "size": 8077
+    },
+    {
+      "path": "wechat_auto.py",
+      "sha256": "04db7ac0d84248c77d5c8b85cb502f29c0990f203c2eeea3a77f2af4c45687fe",
+      "size": 7597
+    },
+    {
+      "path": "wechat_pick.py",
+      "sha256": "65fad5026dbb3ad7ee6ba208e0cb1f1f931270e2e81f5f62245f0fc1d7f00097",
+      "size": 5900
+    },
+    {
+      "path": "live.py",
+      "sha256": "bfaf77ca6da1807b398a51d4498989df12790a0cdaff72aaf336de23fbb2cca0",
+      "size": 7279
+    },
+    {
+      "path": "apiclient.py",
+      "sha256": "ef5a1eb36a1f0c04d20158b8ed7f9c689bc8af2632b3141845f80d5e4b86ad54",
+      "size": 2512
+    },
+    {
+      "path": "archive_recs.py",
+      "sha256": "44b8a98eab0777eb991ac52c62b8f25dfd7593e67a64073809d73a8e612cbc7d",
+      "size": 2594
+    },
+    {
+      "path": "clipboard_watch.py",
+      "sha256": "6f73e5f908d281cb1bc1821c59957c1daa825df012cec975bb138785a07348a1",
+      "size": 5839
+    },
+    {
+      "path": "stock_app.py",
+      "sha256": "04cd200584b57f218ea60140fce47f710e6d8d5e89eca1752607158b082b3254",
+      "size": 27691
+    },
+    {
+      "path": "engine.py",
+      "sha256": "016c7bff2bf0ab58a35c2846a1a90a761a2e7feb2317af6dbca8b9ec9b4515a1",
+      "size": 9089
+    },
+    {
+      "path": "scan.py",
+      "sha256": "91eb5066bb935969fd31543d364d597d04e804460ef2175f6221639d6cdc2cff",
+      "size": 3725
+    },
+    {
+      "path": "recs.py",
+      "sha256": "254d0c827fa135b9bf18fb4608a6a1376599d805b7d7f82f6305cb2738e5a976",
+      "size": 5710
+    },
+    {
+      "path": "strategies.py",
+      "sha256": "a34b6bfb7ca012f95e379f36495607b668358b1af84f6907fc6c6f11d9d84801",
+      "size": 1852
+    },
+    {
+      "path": "backtest_lib.py",
+      "sha256": "3887daf946f6cbf029402658dbc825c056b14ed870229f32d72da5675fef9014",
+      "size": 7159
+    }
+  ]
+}
