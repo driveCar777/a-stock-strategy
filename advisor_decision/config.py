@@ -10,9 +10,27 @@ DB_PATH = os.environ.get('ADVISOR_DB_PATH', os.path.join(DATA_DIR, 'advisor.db')
 LOG_DIR = os.path.join(DATA_DIR, 'logs')
 
 # ---------- 密钥（只读环境变量）----------
+# 标准名称：DEEPSEEK_API_KEY
+# 兼容名称：DeepseekAPI（用户实际配置的名称，Windows 环境变量名不区分大小写，
+#           但两者是不同名字，因此按优先级依次尝试）
+DEEPSEEK_KEY_NAMES = ('DEEPSEEK_API_KEY', 'DeepseekAPI', 'DEEPSEEK_KEY')
+
+
 def get_deepseek_key():
-    """DeepSeek API Key，只从环境变量读取"""
-    return os.environ.get('DEEPSEEK_API_KEY', '').strip()
+    """DeepSeek API Key，只从环境变量读取（多个候选名，取第一个非空）"""
+    for name in DEEPSEEK_KEY_NAMES:
+        v = os.environ.get(name, '').strip()
+        if v:
+            return v
+    return ''
+
+
+def get_deepseek_key_source():
+    """返回实际使用的环境变量名（用于诊断，不返回值）"""
+    for name in DEEPSEEK_KEY_NAMES:
+        if os.environ.get(name, '').strip():
+            return name
+    return None
 
 
 def has_deepseek():
@@ -25,6 +43,12 @@ def mask(key):
     if len(key) <= 12:
         return '***'
     return key[:4] + '*' * (len(key) - 8) + key[-4:]
+
+
+# ---------- DeepSeek API 参数 ----------
+DEEPSEEK_BASE_URL = os.environ.get('DEEPSEEK_BASE_URL', 'https://api.deepseek.com')
+DEEPSEEK_MODEL = os.environ.get('DEEPSEEK_MODEL', 'deepseek-chat')
+DEEPSEEK_TIMEOUT = int(os.environ.get('DEEPSEEK_TIMEOUT', '30'))
 
 
 def get_moect_keys_path():

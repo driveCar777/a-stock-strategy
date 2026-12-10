@@ -22,10 +22,15 @@ import argparse
 import subprocess
 import datetime
 
-PROD = r'D:\DeepseekHarness\股票分析投资'
-VERSIONS = r'D:\DeepseekHarness\股票分析投资_versions'
+PROD = os.environ.get('DEPLOY_ROOT', r'D:\DeepseekHarness\股票分析投资')
+VERSIONS = os.environ.get('DEPLOY_VERSIONS', r'D:\DeepseekHarness\股票分析投资_versions')
 DEPLOY_DIR = os.path.join(PROD, 'deploy')
 MANIFEST_DIR = os.path.join(DEPLOY_DIR, 'manifests')
+
+# git 仓库根（沙箱演练时 PROD 不是仓库，需单独指定）
+REPO_ROOT = os.environ.get('DEPLOY_REPO', r'D:\DeepseekHarness\股票分析投资')
+# 演练模式：跳过一切系统级操作（定时任务）
+DRILL = os.environ.get('DEPLOY_DRILL', '').lower() in ('1', 'true', 'yes')
 
 # 运行时闭包（13 个文件）—— 部署只管理这些 + manifest 中新增的模块
 RUNTIME_FILES = [
@@ -81,19 +86,22 @@ def cmd_backup(args):
         files.append(dict(path=f, sha256=h, size=os.path.getsize(src)))
         log('  ✓ %-22s %s' % (f, h[:16]))
 
-    # 定时任务 XML 备份
-    xml_dir = os.path.join(dst, 'tasks')
-    os.makedirs(xml_dir, exist_ok=True)
-    for task in ['微信推荐归档', '微信跟单守护', '微信密钥刷新']:
-        try:
-            r = subprocess.run(['schtasks', '/Query', '/TN', task, '/XML'],
-                               capture_output=True, timeout=60)
-            if r.returncode == 0:
-                p = os.path.join(xml_dir, task + '.xml')
-                open(p, 'wb').write(r.stdout)
-                log('  ✓ 任务XML %s' % task)
-        except Exception as e:
-            log('  ⚠️ 任务XML %s 失败: %s' % (task, e))
+    # 定时任务 XML 备份（演练模式跳过，避免碰真实系统）
+    if DRILL:
+        log('  [DRILL] 跳过定时任务 XML 备份')
+    else:
+        xml_dir = os.path.join(dst, 'tasks')
+        os.makedirs(xml_dir, exist_ok=True)
+        for task in ['微信推荐归档', '微信跟单守护', '微信密钥刷新']:
+            try:
+                r = subprocess.run(['schtasks', '/Query', '/TN', task, '/XML'],
+                                   capture_output=True, timeout=60)
+                if r.returncode == 0:
+                    p = os.path.join(xml_dir, task + '.xml')
+                    open(p, 'wb').write(r.stdout)
+                    log('  ✓ 任务XML %s' % task)
+            except Exception as e:
+                log('  ⚠️ 任务XML %s 失败: %s' % (task, e))
 
     manifest = dict(tag=tag, created_at=datetime.datetime.now().isoformat(),
                     source='prod', files=files)
@@ -140,7 +148,7 @@ def cmd_deploy(args):
     os.makedirs(tmp, exist_ok=True)
     log('从 git 导出 commit %s …' % args.commit[:8])
     r = subprocess.run(['git', 'archive', args.commit, '-o',
-                        os.path.join(tmp, 'src.tar')], cwd=PROD,
+                        os.path.join(tmp, 'src.tar')], cwd=REPO_ROOT,
                        capture_output=True, timeout=300)
     if r.returncode != 0:
         log('❌ git archive 失败: %s' % r.stderr.decode('utf-8', 'ignore')[:200])
@@ -230,7 +238,9 @@ def cmd_rollback(args):
 
     # 恢复定时任务 XML
     xml_dir = os.path.join(src_dir, 'tasks')
-    if os.path.isdir(xml_dir):
+    if DRILL:
+        log('  [DRILL] 跳过定时任务恢复（不操作真实系统）')
+    elif os.path.isdir(xml_dir):
         for fn in os.listdir(xml_dir):
             if fn.endswith('.xml'):
                 task = fn[:-4]
