@@ -1,0 +1,3 @@
+﻿date,stock,A_rows,D_rows,A_unique,D_unique,A_dup,D_dup,A_sorted,D_sorted,only_A,only_D,common,price_open_diff,price_close_diff,vol_diff_bars,amt_diff_bars,ohlc_all_same,cum_vol_A,cum_vol_D,cum_vol_ratio,cum_amt_A,cum_amt_D,cum_amt_abserr,best_shift
+2025-01-02,000001.SZ,241,241,241,241,0,0,True,True,0,0,241,235,231,239,239,0,181959700.0,181959699.0,0.99999999,2102969923.0,2102923075.0,-46848.0,0
+2023-06-15,000001.SZ,241,241,241,241,0,0,True,True,0,0,241,235,237,238,240,0,92530100.0,92530056.0,0.99999952,1064628956.0,1064567235.0,-61721.0,0

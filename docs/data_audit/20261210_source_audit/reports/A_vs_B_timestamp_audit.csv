@@ -1,0 +1,5 @@
+﻿date,stock,A_rows,B_rows,A_unique_ts,B_unique_ts,A_dup_ts,B_dup_ts,A_sorted,B_sorted,only_in_A,only_in_B,common,common_ohlc_diff,common_vol_diff,common_amt_diff,first_diff
+2015-06-15,sz000001,241,241,241,241,0,0,True,True,0,0,241,0,0,0,
+2018-03-05,sz000001,241,241,241,241,0,0,True,True,0,0,241,0,0,0,
+2023-06-15,sz000001,241,241,241,241,0,0,True,True,0,0,241,0,0,0,
+2025-01-02,sz000001,241,241,241,241,0,0,True,True,0,0,241,0,0,0,
