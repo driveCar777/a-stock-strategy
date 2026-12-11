@@ -1,0 +1,2 @@
+# 记录时间	文件	旧SHA256	新SHA256	原因
+2026-12-11 15:16:39	wechat_gui.py	a45771196b8921f002d9db7222943705ae9907413c057b7824ada27e939c8bcc	9dc4997569c0497c3d07d535eb10fe85b505959bce310f2243a813c8d0ca72a3	GUI v2部署：wechat_gui.py 改为启动器(原版存wechat_gui_legacy.py)
