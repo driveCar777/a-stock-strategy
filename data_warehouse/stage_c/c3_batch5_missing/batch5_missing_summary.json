@@ -1,0 +1,24 @@
+{
+ "checked_at": "2026-12-11 14:57:24",
+ "staging_rows": 4851,
+ "theoretical_rows": 4860,
+ "source_allowed_rows": 4851,
+ "gap_vs_theory": 9,
+ "gap_vs_source_allowed": 0,
+ "missing_count": 0,
+ "missing_by_class": {},
+ "extraction_missing_count": 0,
+ "conclusion": "9 行缺口 = 300353 在 2025 年源数据仅 234 个交易日（缺 9 天，源ZIP确认无这些日期记录，判为 suspended）。staging 234 天与源完全一致，无 extraction_missing。",
+ "missing_days_300353": [
+  "2025-10-21",
+  "2025-10-22",
+  "2025-10-23",
+  "2025-10-24",
+  "2025-10-27",
+  "2025-10-28",
+  "2025-10-29",
+  "2025-10-30",
+  "2025-10-31"
+ ],
+ "verified_no_extraction_missing": true
+}

@@ -1,0 +1,25 @@
+[
+ {
+  "change_id": "ADJ-2026-12-11-001",
+  "data_source": "BDP_Daily_All",
+  "source_zip": "01_原始数据/百度网盘_2000-26.4/股票日线/股票全量数据.zip",
+  "old_adjustment_type": "unknown",
+  "new_adjustment_type": "none",
+  "approved_by": "user",
+  "approved_at": "2026-12-11",
+  "evidence": [
+   "30股 × 7年（2000/2005/2010/2015/2020/2024/2025）= 164组，收盘价比值全部 = 1.0（100%）",
+   "6个除权日（含2015-04-13 -16.46%）与BDP_Daily_None完全一致",
+   "成交量（折股后）与成交额完全一致",
+   "覆盖 2000~2025 年"
+  ],
+  "audit_reports": [
+   "06_备份与校验/stage_c/c3_batch4_adjcheck/bdp_daily_all_adjcheck.csv",
+   "06_备份与校验/stage_c/c3_batch4_adjcheck/exdiv_detail.csv",
+   "06_备份与校验/stage_c/c3_batch6_adjcheck2/bdp_all_vs_none_extended.csv"
+  ],
+  "scope_note": "仅 BDP_Daily_All；SRC012/SRC013 仍为 unknown；其他数据源口径不变",
+  "no_raw_zip_modification": true,
+  "no_historical_manifest_overwrite": true
+ }
+]
