@@ -1,0 +1,42 @@
+{
+ "ok": 377,
+ "skip": 55,
+ "fail": 0,
+ "generated": 84040,
+ "inserted": 84040,
+ "before": [
+  3,
+  390
+ ],
+ "after": [
+  380,
+  84430
+ ],
+ "detail": [
+  {
+   "code": "000026.SZ",
+   "days": 223,
+   "inserted": 223
+  },
+  {
+   "code": "000062.SZ",
+   "days": 223,
+   "inserted": 223
+  },
+  {
+   "code": "000065.SZ",
+   "days": 223,
+   "inserted": 223
+  },
+  {
+   "code": "000158.SZ",
+   "days": 223,
+   "inserted": 223
+  },
+  {
+   "code": "000333.SZ",
+   "days": 223,
+   "inserted": 223
+  }
+ ]
+}

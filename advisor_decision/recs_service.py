@@ -185,12 +185,38 @@ def persist_recommendation(recommendation_date, raw_message,
             rid, None, 'message_captured', now(), message_source,
             json.dumps(parsed, ensure_ascii=False), now()))
         c.commit()
+        auto_enqueue_backfill([norm_code(it.get('stock_code'))
+                               for it in (items or [])
+                               if it.get('stock_code')])
         return rid, True
     except Exception as e:
         c.rollback()
         raise
     finally:
         c.close()
+
+
+def auto_enqueue_backfill(codes, priority='P0'):
+    """新推荐股票自动进入补数优先队列（缺什么补什么）
+
+    只入队，不阻塞录入；失败不影响推荐保存。
+    """
+    try:
+        import sys as _sys, os as _os
+        _root = _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))
+        if _root not in _sys.path:
+            _sys.path.insert(0, _root)
+        from daily_data_updater import priority as PQ
+        n = 0
+        for code in codes:
+            if not code:
+                continue
+            for dt in ('daily', 'minute', 'auction'):
+                PQ.enqueue(code, dt, priority, 'new_recommendation')
+                n += 1
+        return n
+    except Exception:
+        return 0
 
 
 def add_event(recommendation_id, event_type, stock_code=None,

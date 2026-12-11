@@ -1,0 +1,92 @@
+{
+ "file_sources": [
+  {
+   "name": "BDP_Daily_All",
+   "exists": true,
+   "size_mb": 1085.2,
+   "min": "1991-04-03",
+   "max": "2025-12-31"
+  },
+  {
+   "name": "BDP_Daily_None",
+   "exists": true,
+   "size_mb": 1408.5,
+   "min": "2000-01-04",
+   "max": "2026-04-24"
+  },
+  {
+   "name": "BDP_Daily_Fwd",
+   "exists": true,
+   "size_mb": 1376.8,
+   "min": "2000-01-04",
+   "max": "2026-04-24"
+  },
+  {
+   "name": "BDP_Daily_Bwd",
+   "exists": true,
+   "size_mb": 1451.6,
+   "min": "2000-01-04",
+   "max": "2026-04-24"
+  },
+  {
+   "name": "BDP_1d_price",
+   "exists": true,
+   "size_mb": 742.2,
+   "min": "2010-01-04",
+   "max": "2026-03-13"
+  }
+ ],
+ "minute_available": {
+  "stocks": 3850,
+  "sample_min": "2026-01-05",
+  "sample_max": "2026-12-04"
+ },
+ "api_status": {
+  "stk_mins": "✅ 可用（分钟线，可聚合日线）",
+  "stk_auction": "✅ 可用",
+  "stk_auction_o": "✅ 可用",
+  "daily": "❌ api not purchased",
+  "stk_daily": "❌ api not purchased",
+  "daily_bar": "❌ api not purchased",
+  "pro_bar": "❌ api not purchased",
+  "stk_daily_bar": "❌ api not purchased"
+ },
+ "plans": [
+  {
+   "id": "A",
+   "name": "BDP_Daily_None 文件源",
+   "coverage": "2000-01-04 ~ 2026-04-24",
+   "gap": "2026-04-25 ~ 至今（约 7.5 个月）",
+   "cost": "0",
+   "quality": "官方复权口径明确",
+   "verdict": "可用但缺 2026-04-25 以后"
+  },
+  {
+   "id": "B",
+   "name": "分钟线聚合 derived_daily",
+   "coverage": "2026-06-01 ~ 2026-12-04（1min_全市场实际范围）",
+   "gap": "2026-12-05 ~ 至今",
+   "cost": "0（本地已有，仅需计算）",
+   "quality": "derived：由241根分钟聚合，非官方日线；需标记 derived",
+   "verdict": "✅ 推荐：可补齐 2026-06~12-04"
+  },
+  {
+   "id": "C",
+   "name": "stk_mins API 拉取后聚合",
+   "coverage": "可按日期范围拉任意历史",
+   "gap": "受 API 限流，3850股×N日",
+   "cost": "高（1.2s/次）",
+   "quality": "derived",
+   "verdict": "仅用于缺口补数，不做全量"
+  },
+  {
+   "id": "D",
+   "name": "购买日线 API 权限",
+   "coverage": "若支持则最完整",
+   "gap": "—",
+   "cost": "需付费",
+   "quality": "官方口径",
+   "verdict": "仅在 A/B/C 不足时考虑"
+  }
+ ]
+}
