@@ -1,0 +1,105 @@
+{
+ "fetched_at": "2026-12-11T13:30:00+08:00",
+ "source": "quantdata888 API (stk_mins 1min)",
+ "note": "只读调用外部API，数据写入本目录，不修改原始行情仓库",
+ "stocks": {
+  "300353.SZ": "东土科技",
+  "603496.SH": "恒为科技",
+  "603583.SH": "捷昌驱动",
+  "002086.SZ": "东方海洋",
+  "002268.SZ": "电科网安",
+  "002272.SZ": "川润股份",
+  "002111.SZ": "新推荐(12-11)"
+ },
+ "dates": [
+  "2026-12-01",
+  "2026-12-02",
+  "2026-12-03",
+  "2026-12-04",
+  "2026-12-05",
+  "2026-12-07",
+  "2026-12-08",
+  "2026-12-09",
+  "2026-12-10",
+  "2026-12-11"
+ ],
+ "results": [
+  {
+   "code": "300353.SZ",
+   "date": "2026-12-05",
+   "status": "empty"
+  },
+  {
+   "code": "300353.SZ",
+   "date": "2026-12-11",
+   "status": "error",
+   "msg": "stk_mins failed: code=2004 数据正在同步，请稍后重试"
+  },
+  {
+   "code": "603496.SH",
+   "date": "2026-12-05",
+   "status": "empty"
+  },
+  {
+   "code": "603496.SH",
+   "date": "2026-12-11",
+   "status": "error",
+   "msg": "stk_mins failed: code=2004 数据正在同步，请稍后重试"
+  },
+  {
+   "code": "603583.SH",
+   "date": "2026-12-05",
+   "status": "empty"
+  },
+  {
+   "code": "603583.SH",
+   "date": "2026-12-11",
+   "status": "error",
+   "msg": "stk_mins failed: code=2004 数据正在同步，请稍后重试"
+  },
+  {
+   "code": "002086.SZ",
+   "date": "2026-12-05",
+   "status": "empty"
+  },
+  {
+   "code": "002086.SZ",
+   "date": "2026-12-11",
+   "status": "error",
+   "msg": "stk_mins failed: code=2004 数据正在同步，请稍后重试"
+  },
+  {
+   "code": "002268.SZ",
+   "date": "2026-12-05",
+   "status": "empty"
+  },
+  {
+   "code": "002268.SZ",
+   "date": "2026-12-11",
+   "status": "error",
+   "msg": "stk_mins failed: code=2004 数据正在同步，请稍后重试"
+  },
+  {
+   "code": "002272.SZ",
+   "date": "2026-12-05",
+   "status": "empty"
+  },
+  {
+   "code": "002272.SZ",
+   "date": "2026-12-11",
+   "status": "error",
+   "msg": "stk_mins failed: code=2004 数据正在同步，请稍后重试"
+  },
+  {
+   "code": "002111.SZ",
+   "date": "2026-12-05",
+   "status": "empty"
+  },
+  {
+   "code": "002111.SZ",
+   "date": "2026-12-11",
+   "status": "error",
+   "msg": "stk_mins failed: code=2004 数据正在同步，请稍后重试"
+  }
+ ]
+}
