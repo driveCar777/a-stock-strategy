@@ -1,0 +1,15 @@
+{
+ "mode": "auction",
+ "started": "2026-12-11 23:55:06",
+ "auction": {
+  "requested": 88,
+  "ok": 86,
+  "fail": 2,
+  "rows": 644458,
+  "elapsed": 434.9
+ },
+ "final": {
+  "rec_dates": 102,
+  "auction_cov": 100
+ }
+}

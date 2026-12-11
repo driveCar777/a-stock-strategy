@@ -1,0 +1,15 @@
+{
+ "created": true,
+ "enqueue_ok": true,
+ "types": [
+  "auction",
+  "daily",
+  "minute"
+ ],
+ "daily_rows": 95,
+ "dup_created": false,
+ "queue_count": 3,
+ "final_status": "completed",
+ "incremental_ok": true,
+ "at": "2026-12-11 23:27:39"
+}

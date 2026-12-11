@@ -1,0 +1,73 @@
+{
+ "ok": 51,
+ "fail": 4,
+ "generated": 11475,
+ "inserted": 11475,
+ "detail": [
+  {
+   "code": "300698.SZ",
+   "minutes": 54225,
+   "days": 225,
+   "inserted": 225
+  },
+  {
+   "code": "300731.SZ",
+   "minutes": 54225,
+   "days": 225,
+   "inserted": 225
+  },
+  {
+   "code": "300740.SZ",
+   "minutes": 54225,
+   "days": 225,
+   "inserted": 225
+  },
+  {
+   "code": "300748.SZ",
+   "minutes": 54225,
+   "days": 225,
+   "inserted": 225
+  },
+  {
+   "code": "300767.SZ",
+   "minutes": 54225,
+   "days": 225,
+   "inserted": 225
+  },
+  {
+   "code": "300772.SZ",
+   "minutes": 54225,
+   "days": 225,
+   "inserted": 225
+  },
+  {
+   "code": "300819.SZ",
+   "minutes": 54225,
+   "days": 225,
+   "inserted": 225
+  },
+  {
+   "code": "300840.SZ",
+   "minutes": 54225,
+   "days": 225,
+   "inserted": 225
+  },
+  {
+   "code": "301015.SZ",
+   "error": "stk_mins failed: TimeoutError('The read operation timed out')"
+  },
+  {
+   "code": "301025.SZ",
+   "error": "stk_mins failed: TimeoutError('The read operation timed out')"
+  },
+  {
+   "code": "600003.SH",
+   "error": "stk_mins failed: code=2004 本地分钟数据查询失败"
+  },
+  {
+   "code": "601028.SH",
+   "error": "stk_mins failed: code=2004 本地分钟数据查询失败"
+  }
+ ],
+ "elapsed": 4664.0
+}

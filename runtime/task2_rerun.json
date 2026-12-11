@@ -1,0 +1,109 @@
+{
+ "ok": 32,
+ "fail": 2,
+ "inserted": 4486,
+ "done": [
+  {
+   "code": "301015.SZ",
+   "days": 211,
+   "inserted": 211
+  },
+  {
+   "code": "301025.SZ",
+   "days": 225,
+   "inserted": 225
+  },
+  {
+   "code": "301197.SZ",
+   "days": 225,
+   "inserted": 225
+  },
+  {
+   "code": "301205.SZ",
+   "days": 225,
+   "inserted": 225
+  },
+  {
+   "code": "301219.SZ",
+   "days": 225,
+   "inserted": 225
+  },
+  {
+   "code": "301238.SZ",
+   "days": 225,
+   "inserted": 225
+  },
+  {
+   "code": "301257.SZ",
+   "days": 225,
+   "inserted": 225
+  },
+  {
+   "code": "301281.SZ",
+   "days": 225,
+   "inserted": 225
+  },
+  {
+   "code": "301302.SZ",
+   "days": 225,
+   "inserted": 225
+  },
+  {
+   "code": "301303.SZ",
+   "days": 225,
+   "inserted": 225
+  },
+  {
+   "code": "301313.SZ",
+   "days": 225,
+   "inserted": 225
+  },
+  {
+   "code": "301393.SZ",
+   "days": 225,
+   "inserted": 225
+  },
+  {
+   "code": "301408.SZ",
+   "days": 225,
+   "inserted": 225
+  },
+  {
+   "code": "301500.SZ",
+   "days": 225,
+   "inserted": 225
+  },
+  {
+   "code": "301535.SZ",
+   "days": 225,
+   "inserted": 225
+  },
+  {
+   "code": "688268.SH",
+   "days": 225,
+   "inserted": 225
+  },
+  {
+   "code": "688596.SH",
+   "days": 225,
+   "inserted": 225
+  },
+  {
+   "code": "688648.SH",
+   "days": 225,
+   "inserted": 225
+  },
+  {
+   "code": "688687.SH",
+   "days": 225,
+   "inserted": 225
+  },
+  {
+   "code": "688793.SH",
+   "days": 225,
+   "inserted": 225
+  }
+ ],
+ "elapsed": 2274.2,
+ "still_unavail": 2
+}
