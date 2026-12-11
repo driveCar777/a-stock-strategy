@@ -1,0 +1,41 @@
+{
+ "zip_1d": {
+  "entries": 3930,
+  "start": "20100104",
+  "end": "20260313"
+ },
+ "coverage": {
+  "BDP_Daily_None": {
+   "rows": 6213,
+   "start": "2000-01-04",
+   "end": "2026-04-24",
+   "cols": 38
+  },
+  "BDP_Daily_Fwd": {
+   "rows": 6213,
+   "start": "2000-01-04",
+   "end": "2026-04-24",
+   "cols": 38
+  },
+  "BDP_Daily_Bwd": {
+   "rows": 6213,
+   "start": "2000-01-04",
+   "end": "2026-04-24",
+   "cols": 38
+  },
+  "BDP_Daily_All": {
+   "rows": 9439,
+   "start": "1991-04-03",
+   "end": "2025-12-31",
+   "cols": 30
+  },
+  "SRC012": {
+   "rows": 1254541,
+   "cols": 14
+  },
+  "SRC013": {
+   "rows": 1254541,
+   "cols": 36
+  }
+ }
+}
