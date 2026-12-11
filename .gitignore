@@ -101,3 +101,21 @@ research/output/
 # ========== 数据盘点（大文件不入库）==========
 数据盘点/*.csv
 
+
+# ========== 真实投顾跟踪账本（隐私数据，绝不提交）==========
+research/phase2e/future_ledger/raw_messages/
+research/phase2e/future_ledger/attachments/
+research/phase2e/future_ledger/parsed_records/
+research/phase2e/future_ledger/analysis_records/
+research/phase2e/future_ledger/simulated_orders/
+research/phase2e/future_ledger/simulated_accounts/
+research/phase2e/future_ledger/daily_reports/
+research/phase2e/future_ledger/monthly_reports/
+research/phase2e/future_ledger/manifests/
+research/phase2e/future_ledger/*.flag
+# 但允许提交脚本与文档
+!research/phase2e/future_ledger/README.md
+!research/phase2e/future_ledger/schema.md
+!research/phase2e/future_ledger/scripts/
+!research/phase2e/future_ledger/templates/
+!research/phase2e/future_ledger/docs/
