@@ -1,0 +1,40 @@
+{
+ "verified_at": "2026-12-11 14:29:14",
+ "method": "逐文件 4MB 块 SHA256，单文件串行，低负载",
+ "results": [
+  {
+   "dataset_id": "DS_MIGRATED_DAILY",
+   "source": "D:\\A股历史日线",
+   "target": "E:\\A股量化数据仓库\\01_raw\\D盘历史日线",
+   "source_files": 26,
+   "target_files": 26,
+   "files_match": true,
+   "source_bytes": 413942259,
+   "target_bytes": 413942259,
+   "bytes_match": true,
+   "sha_ok": 26,
+   "sha_bad": 0,
+   "size_bad": 0,
+   "missing_target": 0,
+   "extra_target": 0,
+   "verdict": "PASS"
+  },
+  {
+   "dataset_id": "DS_MIGRATED_DAILY2",
+   "source": "D:\\A股历史日线2",
+   "target": "E:\\A股量化数据仓库\\01_raw\\D盘历史日线2",
+   "source_files": 6,
+   "target_files": 6,
+   "files_match": true,
+   "source_bytes": 495885026,
+   "target_bytes": 495885026,
+   "bytes_match": true,
+   "sha_ok": 6,
+   "sha_bad": 0,
+   "size_bad": 0,
+   "missing_target": 0,
+   "extra_target": 0,
+   "verdict": "PASS"
+  }
+ ]
+}

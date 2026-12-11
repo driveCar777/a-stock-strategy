@@ -1,0 +1,31 @@
+{
+ "probed_at": "2026-12-11 14:29:32",
+ "datasets": [
+  {
+   "dataset_id": "DS_MIGRATED_DAILY",
+   "orig": "D:\\A股历史日线",
+   "current": "E:\\A股量化数据仓库\\01_raw\\D盘历史日线",
+   "files": 26,
+   "rows": 15275159,
+   "columns": "date;day_c;day_h;day_l;vol;amount;o930;c0935;c0940;c0945;c1030;c1500;code;name",
+   "start_date": "2000-06-09",
+   "end_date": "2025-12-31",
+   "n_symbols": 5435,
+   "volume_unit": "待核实",
+   "adjustment": "unknown"
+  },
+  {
+   "dataset_id": "DS_MIGRATED_DAILY2",
+   "orig": "D:\\A股历史日线2",
+   "current": "E:\\A股量化数据仓库\\01_raw\\D盘历史日线2",
+   "files": 6,
+   "rows": 6720308,
+   "columns": "date;day_c;day_h;day_l;vol;amount;o930;t0930;t0931;t0932;t0933;t0934;t0935;t0936;t0937;t0938;t0939;t0940;t0941;t0942;t0943;t0944;t0945;t1000;t1030;t1100;t1130;t1330;t1400;t1430;t1457;t1500;v0945;v1000;code;name",
+   "start_date": "2020-01-02",
+   "end_date": "2025-12-31",
+   "n_symbols": 5435,
+   "volume_unit": "待核实",
+   "adjustment": "unknown"
+  }
+ ]
+}
