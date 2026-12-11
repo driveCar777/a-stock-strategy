@@ -1,0 +1,130 @@
+{
+ "db_tables": {
+  "auction_data": {
+   "rows": 17269,
+   "cols": [
+    "ts_code",
+    "trade_date",
+    "auction_type",
+    "open",
+    "high",
+    "low",
+    "close",
+    "vol",
+    "amount",
+    "vwap",
+    "pre_close",
+    "turnover_rate",
+    "volume_ratio",
+    "float_share",
+    "source",
+    "fetched_at"
+   ]
+  },
+  "daily_bars": {
+   "rows": 390,
+   "cols": [
+    "ts_code",
+    "trade_date",
+    "open",
+    "high",
+    "low",
+    "close",
+    "vol",
+    "amount",
+    "source",
+    "adj_type",
+    "bar_count",
+    "created_at"
+   ]
+  },
+  "data_issues": {
+   "rows": 0,
+   "cols": [
+    "id",
+    "run_id",
+    "ts_code",
+    "trade_date",
+    "freq",
+    "issue_type",
+    "severity",
+    "detail",
+    "created_at"
+   ]
+  },
+  "data_sync_log": {
+   "rows": 24,
+   "cols": [
+    "id",
+    "run_id",
+    "api",
+    "ts_code",
+    "params",
+    "started_at",
+    "finished_at",
+    "ok",
+    "rows",
+    "code",
+    "message",
+    "duration_ms"
+   ]
+  },
+  "minute_bars": {
+   "rows": 94470,
+   "cols": [
+    "ts_code",
+    "freq",
+    "trade_time",
+    "trade_date",
+    "open",
+    "high",
+    "low",
+    "close",
+    "vol",
+    "amount",
+    "source",
+    "fetched_at"
+   ]
+  },
+  "realtime_snapshots": {
+   "rows": 3,
+   "cols": [
+    "id",
+    "ts_code",
+    "snapshot_at",
+    "kind",
+    "trade_time",
+    "name",
+    "pre_close",
+    "open",
+    "high",
+    "low",
+    "close",
+    "vol",
+    "amount",
+    "raw_json"
+   ]
+  },
+  "sqlite_sequence": {
+   "rows": 2,
+   "cols": [
+    "name",
+    "seq"
+   ]
+  },
+  "stock_basic": {
+   "rows": 3,
+   "cols": [
+    "ts_code",
+    "symbol",
+    "name",
+    "exchange",
+    "board",
+    "list_date",
+    "source",
+    "updated_at"
+   ]
+  }
+ },
+ "apis": []
+}
