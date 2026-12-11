@@ -1,0 +1,8 @@
+{
+ "adjustment_type": "unknown",
+ "evidence_rows": 25,
+ "all_close_identical": true,
+ "exdiv_checked": 6,
+ "conclusion": "所有可比年份及除权日前后价格均与不复权一致 -> 倾向 none，但仍需更多股票样本，暂保持 unknown",
+ "note": "未获充分证据前保持 unknown（用户要求4）"
+}
