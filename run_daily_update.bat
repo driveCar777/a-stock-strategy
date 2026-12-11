@@ -8,7 +8,7 @@ cd /d "%ROOT%"
 set PYTHONIOENCODING=utf-8
 if not exist "%ROOT%\runtime" mkdir "%ROOT%\runtime"
 echo [%date% %time%] START daily update>>"%ROOT%\runtime\daily_update.log"
-"%PY%" -X utf8 -m daily_data_updater all --lookback 30>>"%ROOT%\runtime\daily_update.log" 2>&1
+"%PY%" -X utf8 -m daily_data_updater all --lookback 30 --download>>"%ROOT%\runtime\daily_update.log" 2>&1
 set RC=%ERRORLEVEL%
 echo [%date% %time%] END rc=%RC%>>"%ROOT%\runtime\daily_update.log"
 exit /b %RC%

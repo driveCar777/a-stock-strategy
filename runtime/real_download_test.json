@@ -1,0 +1,187 @@
+{
+ "minute_test": {
+  "day": "2026-12-04",
+  "downloaded": 241,
+  "validation": {
+   "checks": [
+    {
+     "check": "每股票241根",
+     "result": "PASS",
+     "detail": "min=241 max=241"
+    },
+    {
+     "check": "主键唯一",
+     "result": "PASS",
+     "detail": "dup=0"
+    },
+    {
+     "check": "OHLC关系",
+     "result": "PASS",
+     "detail": ""
+    },
+    {
+     "check": "时间范围09:30~15:00",
+     "result": "PASS",
+     "detail": "09:30~15:00"
+    },
+    {
+     "check": "日期一致",
+     "result": "PASS",
+     "detail": ""
+    },
+    {
+     "check": "价格为正",
+     "result": "PASS",
+     "detail": ""
+    },
+    {
+     "check": "成交量非负",
+     "result": "PASS",
+     "detail": ""
+    }
+   ],
+   "pass_n": 7,
+   "fail_n": 0,
+   "ok": true
+  },
+  "write1": {
+   "inserted": 0,
+   "replaced": 241
+  },
+  "write2": {
+   "inserted": 0,
+   "replaced": 241
+  },
+  "before": 241,
+  "after1": 241,
+  "after2": 241,
+  "idempotent": true
+ },
+ "auction_test": {
+  "day": "2026-10-28",
+  "downloaded": 6094,
+  "n_stock": 6094,
+  "checks": [
+   {
+    "check": "行数>0",
+    "result": "PASS",
+    "detail": "6094"
+   },
+   {
+    "check": "股票数>1000",
+    "result": "PASS",
+    "detail": "6094"
+   },
+   {
+    "check": "无重复主键",
+    "result": "PASS",
+    "detail": "0"
+   },
+   {
+    "check": "价格非空",
+    "result": "FAIL",
+    "detail": "354 空"
+   },
+   {
+    "check": "成交量非负",
+    "result": "PASS",
+    "detail": ""
+   }
+  ],
+  "write1": {
+   "inserted": 6094,
+   "replaced": 0
+  },
+  "write2": {
+   "inserted": 0,
+   "replaced": 6094
+  },
+  "before": 0,
+  "after1": 6094,
+  "after2": 6094,
+  "idempotent": true,
+  "fields": [
+   "ts_code",
+   "trade_date",
+   "vol",
+   "price",
+   "amount",
+   "pre_close",
+   "turnover_rate",
+   "volume_ratio",
+   "float_share"
+  ]
+ },
+ "gap_status": {
+  "before": [
+   [
+    "auction_data",
+    "2026-10-28",
+    "pending"
+   ],
+   [
+    "auction_data",
+    "2026-10-28",
+    "pending"
+   ],
+   [
+    "auction_data",
+    "2026-10-28",
+    "pending"
+   ],
+   [
+    "auction_data",
+    "2026-12-04",
+    "pending"
+   ],
+   [
+    "auction_data",
+    "2026-12-04",
+    "pending"
+   ],
+   [
+    "auction_data",
+    "2026-12-04",
+    "pending"
+   ]
+  ],
+  "after": [
+   [
+    "auction_data",
+    "2026-10-28",
+    "completed"
+   ],
+   [
+    "auction_data",
+    "2026-10-28",
+    "completed"
+   ],
+   [
+    "auction_data",
+    "2026-10-28",
+    "completed"
+   ],
+   [
+    "auction_data",
+    "2026-12-04",
+    "pending"
+   ],
+   [
+    "auction_data",
+    "2026-12-04",
+    "pending"
+   ],
+   [
+    "auction_data",
+    "2026-12-04",
+    "pending"
+   ]
+  ],
+  "changed": true
+ },
+ "gaps_after": {
+  "daily_bars": 0,
+  "minute_bars": 0,
+  "auction_data": 28
+ }
+}

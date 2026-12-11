@@ -1,0 +1,245 @@
+{
+ "started_at": "2026-12-11 15:38:16",
+ "days": [
+  "2026-10-29",
+  "2026-10-30",
+  "2026-11-02",
+  "2026-11-03",
+  "2026-11-04",
+  "2026-11-05",
+  "2026-11-06",
+  "2026-11-09",
+  "2026-11-10",
+  "2026-11-11",
+  "2026-11-12",
+  "2026-11-13",
+  "2026-11-16",
+  "2026-11-17",
+  "2026-11-18",
+  "2026-11-19",
+  "2026-11-20",
+  "2026-11-23",
+  "2026-11-24",
+  "2026-11-25",
+  "2026-11-26",
+  "2026-11-27",
+  "2026-11-30",
+  "2026-12-01",
+  "2026-12-02",
+  "2026-12-03",
+  "2026-12-04",
+  "2026-12-07"
+ ],
+ "done": [
+  {
+   "day": "2026-10-29",
+   "rows": 6094,
+   "inserted": 6094,
+   "replaced": 0,
+   "null_price": 403
+  },
+  {
+   "day": "2026-10-30",
+   "rows": 6094,
+   "inserted": 6094,
+   "replaced": 0,
+   "null_price": 266
+  },
+  {
+   "day": "2026-11-02",
+   "rows": 6098,
+   "inserted": 6098,
+   "replaced": 0,
+   "null_price": 247
+  },
+  {
+   "day": "2026-11-03",
+   "rows": 6098,
+   "inserted": 6098,
+   "replaced": 0,
+   "null_price": 328
+  },
+  {
+   "day": "2026-11-04",
+   "rows": 6099,
+   "inserted": 6099,
+   "replaced": 0,
+   "null_price": 390
+  },
+  {
+   "day": "2026-11-05",
+   "rows": 6099,
+   "inserted": 6099,
+   "replaced": 0,
+   "null_price": 270
+  },
+  {
+   "day": "2026-11-06",
+   "rows": 6099,
+   "inserted": 6099,
+   "replaced": 0,
+   "null_price": 191
+  },
+  {
+   "day": "2026-11-09",
+   "rows": 6100,
+   "inserted": 6100,
+   "replaced": 0,
+   "null_price": 320
+  },
+  {
+   "day": "2026-11-10",
+   "rows": 6100,
+   "inserted": 6100,
+   "replaced": 0,
+   "null_price": 324
+  },
+  {
+   "day": "2026-11-11",
+   "rows": 6101,
+   "inserted": 6101,
+   "replaced": 0,
+   "null_price": 400
+  },
+  {
+   "day": "2026-11-12",
+   "rows": 6101,
+   "inserted": 6101,
+   "replaced": 0,
+   "null_price": 383
+  },
+  {
+   "day": "2026-11-13",
+   "rows": 6100,
+   "inserted": 6100,
+   "replaced": 0,
+   "null_price": 437
+  },
+  {
+   "day": "2026-11-16",
+   "rows": 6096,
+   "inserted": 6096,
+   "replaced": 0,
+   "null_price": 392
+  },
+  {
+   "day": "2026-11-17",
+   "rows": 6100,
+   "inserted": 6100,
+   "replaced": 0,
+   "null_price": 394
+  },
+  {
+   "day": "2026-11-18",
+   "rows": 6101,
+   "inserted": 6101,
+   "replaced": 0,
+   "null_price": 394
+  },
+  {
+   "day": "2026-11-19",
+   "rows": 6101,
+   "inserted": 6101,
+   "replaced": 0,
+   "null_price": 395
+  },
+  {
+   "day": "2026-11-20",
+   "rows": 6101,
+   "inserted": 6101,
+   "replaced": 0,
+   "null_price": 296
+  },
+  {
+   "day": "2026-11-23",
+   "rows": 6101,
+   "inserted": 6101,
+   "replaced": 0,
+   "null_price": 245
+  },
+  {
+   "day": "2026-11-24",
+   "rows": 6102,
+   "inserted": 6102,
+   "replaced": 0,
+   "null_price": 222
+  },
+  {
+   "day": "2026-11-25",
+   "rows": 6102,
+   "inserted": 6102,
+   "replaced": 0,
+   "null_price": 392
+  },
+  {
+   "day": "2026-11-26",
+   "rows": 6102,
+   "inserted": 6102,
+   "replaced": 0,
+   "null_price": 368
+  },
+  {
+   "day": "2026-11-27",
+   "rows": 6102,
+   "inserted": 6102,
+   "replaced": 0,
+   "null_price": 506
+  },
+  {
+   "day": "2026-11-30",
+   "rows": 6102,
+   "inserted": 6102,
+   "replaced": 0,
+   "null_price": 193
+  },
+  {
+   "day": "2026-12-01",
+   "rows": 6102,
+   "inserted": 6102,
+   "replaced": 0,
+   "null_price": 238
+  },
+  {
+   "day": "2026-12-02",
+   "rows": 6102,
+   "inserted": 6102,
+   "replaced": 0,
+   "null_price": 403
+  },
+  {
+   "day": "2026-12-03",
+   "rows": 6102,
+   "inserted": 6102,
+   "replaced": 0,
+   "null_price": 411
+  },
+  {
+   "day": "2026-12-04",
+   "rows": 6100,
+   "inserted": 6100,
+   "replaced": 0,
+   "null_price": 712
+  },
+  {
+   "day": "2026-12-07",
+   "rows": 6103,
+   "inserted": 6103,
+   "replaced": 0,
+   "null_price": 314
+  }
+ ],
+ "failed": [],
+ "total_rows": 170802,
+ "inserted": 170802,
+ "replaced": 0,
+ "elapsed_sec": 68.9,
+ "finished_at": "2026-12-11 15:39:25",
+ "final": {
+  "stocks": 6106,
+  "min": "2026-10-28",
+  "max": "2026-12-08",
+  "days": 30,
+  "rows": 194165,
+  "still_missing": []
+ }
+}

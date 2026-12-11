@@ -249,12 +249,14 @@ def register_gap(data_type, trade_date, ts_code=None, reason=None):
     ensure_gap_table()
     c = sqlite3.connect(DB, timeout=30)
     try:
+        # NULL 在 UNIQUE 中视为互不相同 -> 用 '' 代替 NULL 保证幂等
+        k = ts_code if ts_code else ''
         c.execute("""INSERT INTO data_gap_tasks(
             data_type, trade_date, ts_code, status, reason, created_at,
             updated_at) VALUES (?,?,?,?,?,?,?)
             ON CONFLICT(data_type, trade_date, ts_code) DO UPDATE SET
               reason=excluded.reason, updated_at=excluded.updated_at""",
-            (data_type, trade_date, ts_code, 'pending', reason, now(), now()))
+            (data_type, trade_date, k, 'pending', reason, now(), now()))
         c.commit()
     finally:
         c.close()
@@ -264,13 +266,12 @@ def update_gap_status(data_type, trade_date, ts_code, status, reason=None):
     ensure_gap_table()
     c = sqlite3.connect(DB, timeout=30)
     try:
+        k = ts_code if ts_code else ''
         c.execute("""UPDATE data_gap_tasks
             SET status=?, reason=COALESCE(?,reason), attempts=attempts+1,
                 last_try_at=?, updated_at=?
-            WHERE data_type=? AND trade_date=?
-              AND (ts_code IS ? OR ts_code=?)""",
-            (status, reason, now(), now(), data_type, trade_date,
-             ts_code, ts_code))
+            WHERE data_type=? AND trade_date=? AND ts_code=?""",
+            (status, reason, now(), now(), data_type, trade_date, k))
         c.commit()
     finally:
         c.close()
@@ -381,6 +382,11 @@ def run(mode='check', lookback_days=30, do_download=False):
                     update_gap_status(t['data_type'], t['trade_date'],
                                       t['ts_code'], 'source_unavailable',
                                       'api_unavailable')
+            else:
+                report['download'] = _execute_downloads(
+                    report['tasks'], report)
+                report['downloaded'] = report['download'].get('ok_days', 0)
+                report['failed'] = report['download'].get('fail_days', 0)
         report['finished_at'] = now()
         report['elapsed_sec'] = round(time.time() - t0, 2)
         report['status'] = 'ok' if not report['errors'] else 'partial'
@@ -399,6 +405,86 @@ def run(mode='check', lookback_days=30, do_download=False):
               ensure_ascii=False, indent=1)
     report['report_path'] = rp
     return report
+
+
+def _execute_downloads(tasks, report):
+    """真实下载执行器（串行）"""
+    from . import downloader as DL
+    res = dict(ok_days=0, fail_days=0, rows=0, inserted=0, detail=[],
+               skipped=[])
+    # 1. 竞价：按日聚合（每交易日只需 1 次调用）
+    days = sorted(set(t['trade_date'] for t in tasks
+                      if t['data_type'] == 'auction_data'))
+    for d in days:
+        update_gap_status('auction_data', d, None, 'downloading', 'auto')
+        try:
+            r = DL.download_auction(d, 'detail')
+            if not r['ok']:
+                update_gap_status('auction_data', d, None,
+                                  'source_unavailable',
+                                  str(r.get('error'))[:80])
+                res['fail_days'] += 1
+                res['detail'].append(dict(day=d, ok=False,
+                                          error=r.get('error')))
+                continue
+            cls = DL.classify_auction_nulls(r['df'])
+            w = DL.write_auction_db(r['df'], 'detail')
+            update_gap_status('auction_data', d, None, 'completed', 'auto')
+            res['ok_days'] += 1
+            res['rows'] += r['rows']
+            res['inserted'] += w['inserted']
+            res['detail'].append(dict(day=d, ok=True, rows=r['rows'],
+                                      inserted=w['inserted'],
+                                      null_price=cls['null_price']))
+        except Exception as e:
+            update_gap_status('auction_data', d, None, 'failed',
+                              str(e)[:80])
+            res['fail_days'] += 1
+            res['detail'].append(dict(day=d, ok=False,
+                                      error=str(e)[:120]))
+    # 2. 分钟：按股票+日
+    min_tasks = [t for t in tasks if t['data_type'] == 'minute_bars']
+    for t in min_tasks:
+        if not t.get('ts_code'):
+            res['skipped'].append('minute:%s(无股票指定)' % t['trade_date'])
+            continue
+        update_gap_status('minute_bars', t['trade_date'], t['ts_code'],
+                          'downloading', 'auto')
+        try:
+            r = DL.download_minute([t['ts_code']], t['trade_date'])
+            if not r['ok']:
+                update_gap_status('minute_bars', t['trade_date'],
+                                  t['ts_code'], 'source_unavailable',
+                                  str(r.get('errors'))[:80])
+                res['fail_days'] += 1
+                continue
+            v = DL.validate_minute(r['df'], t['trade_date'])
+            if not v['ok']:
+                update_gap_status('minute_bars', t['trade_date'],
+                                  t['ts_code'], 'failed', 'validation')
+                res['fail_days'] += 1
+                continue
+            w = DL.write_minute_db(r['df'])
+            update_gap_status('minute_bars', t['trade_date'], t['ts_code'],
+                              'completed', 'auto')
+            res['ok_days'] += 1
+            res['rows'] += r['rows']
+            res['inserted'] += w['inserted']
+        except Exception as e:
+            update_gap_status('minute_bars', t['trade_date'], t['ts_code'],
+                              'failed', str(e)[:80])
+            res['fail_days'] += 1
+    # 3. 日线：无 API 权限
+    daily_tasks = [t for t in tasks if t['data_type'] == 'daily_bars']
+    for t in daily_tasks:
+        update_gap_status('daily_bars', t['trade_date'], t.get('ts_code'),
+                          'source_unavailable',
+                          'no_daily_api_permission')
+        res['skipped'].append('daily:%s(无API权限)' % t['trade_date'])
+    report['errors'].append(
+        '日线 %d 个缺口标记 source_unavailable（API 无权限）'
+        % len(daily_tasks)) if daily_tasks else None
+    return res
 
 
 def print_report(r):

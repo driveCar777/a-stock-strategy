@@ -1,0 +1,96 @@
+{
+ "token_status": {
+  "token_prefix": "tk_live_NWi7c77_",
+  "status": "active",
+  "product_code": "basic_15000",
+  "duration_code": "30d",
+  "activated_at": "2026-12-06 14:40:36",
+  "expires_at": "2027-01-05 14:40:36",
+  "remaining_seconds": "2156755",
+  "remaining_text": "24天23小时5分钟",
+  "timezone": "Asia/Shanghai"
+ },
+ "stk_mins": {
+  "fields": [
+   "ts_code",
+   "trade_time",
+   "open",
+   "close",
+   "high",
+   "low",
+   "vol",
+   "amount"
+  ],
+  "n": 241,
+  "sample": [
+   "000001.SZ",
+   "2026-12-04 15:00:00",
+   12.19,
+   12.19,
+   12.19,
+   12.19,
+   1582519.0,
+   19290906.61
+  ]
+ },
+ "stk_mins_hist": {
+  "n": 241,
+  "ok": true
+ },
+ "stk_auction": {
+  "fields": [
+   "ts_code",
+   "trade_date",
+   "vol",
+   "price",
+   "amount",
+   "pre_close",
+   "turnover_rate",
+   "volume_ratio",
+   "float_share"
+  ],
+  "n": 6103
+ },
+ "stk_auction_o": {
+  "fields": [
+   "ts_code",
+   "trade_date",
+   "close",
+   "open",
+   "high",
+   "low",
+   "vol",
+   "amount",
+   "vwap"
+  ],
+  "n": 5582
+ },
+ "daily_probe": {
+  "daily": {
+   "ok": false,
+   "error": "api not purchased"
+  },
+  "stk_daily": {
+   "ok": false,
+   "error": "api not purchased"
+  },
+  "daily_bar": {
+   "ok": false,
+   "error": "api not purchased"
+  },
+  "stk_daily_bar": {
+   "ok": false,
+   "error": "api not purchased"
+  },
+  "pro_bar": {
+   "ok": false,
+   "error": "api not purchased"
+  }
+ },
+ "empty_handling": {
+  "returned": false,
+  "n": 0,
+  "error": "stk_mins failed: code=2004 本地分钟数据查询失败"
+ },
+ "rate_limit_3calls_sec": 3.8
+}
