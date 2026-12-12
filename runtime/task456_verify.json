@@ -1,0 +1,37 @@
+{
+ "d1208_verify": {
+  "api": {
+   "open": 12.16,
+   "high": 12.35,
+   "low": 12.08,
+   "close": 12.19,
+   "vol": 140808508.0,
+   "bars": 241
+  },
+  "price_max_diff": 0.0
+ },
+ "failed_tasks": [
+  {
+   "ts_code": "600003.SH",
+   "data_type": "daily",
+   "priority": "P0",
+   "status": "source_unavailable",
+   "attempts": 3,
+   "last_error": "api_no_data",
+   "last_try_at": "2026-12-11 15:47:46"
+  },
+  {
+   "ts_code": "601028.SH",
+   "data_type": "daily",
+   "priority": "P0",
+   "status": "source_unavailable",
+   "attempts": 3,
+   "last_error": "api_no_data",
+   "last_try_at": "2026-12-11 15:48:52"
+  }
+ ],
+ "auction_missing_rec_dates": [
+  "2025-06-15",
+  "2025-06-22"
+ ]
+}
